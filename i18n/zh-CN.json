@@ -1,0 +1,290 @@
+{
+    "meta": {
+        "description": "深色美学与模块化风格的 Steam 主题，界面清晰、高度可定制，带来更出色的使用体验。",
+        "tags": {
+            "WIP": "开发中",
+            "Modular": "模块化",
+            "Dark": "深色",
+            "Customizable": "可自定义"
+        }
+    },
+    "tabs": {
+        "General": "常规",
+        "Store": "商店",
+        "Library": "库",
+        "Friends & Chat": "好友与聊天",
+        "Community": "社区"
+    },
+    "sections": {
+        "Titlebar": "标题栏",
+        "Sidebar": "侧边栏",
+        "Userpanel": "用户面板",
+        "Other": "其他",
+        "Experimental": "实验性功能",
+        "Pinned": "置顶",
+        "Home": "主页",
+        "Gamepage": "游戏详情页",
+        "Cart": "购物车",
+        "Points Shop": "点数商店",
+        "Firends list": "好友列表",
+        "Friends list": "好友列表",
+        "Profile": "个人资料"
+    },
+    "conditions": {
+        "Window Controls": {
+            "name": "窗口控制按钮",
+            "description": "控制标题栏中窗口按钮（最小化、最大化、关闭）的显示方式",
+            "values": {
+                "Show": "显示",
+                "Show only on hover": "仅悬停时显示",
+                "Hide": "隐藏"
+            }
+        },
+        "Navigation buttons": {
+            "name": "隐藏导航按钮",
+            "description": "隐藏标题栏中的前进/后退导航按钮"
+        },
+        "Always show sidebar": {
+            "name": "始终显示侧边栏",
+            "description": "无论当前处于哪个页面都始终显示侧边栏 \n[i]如果关闭此选项，用户面板和下载栏仅在“库”页面中显示。建议同时开启“仅悬停时显示侧边栏”，以便在商店和社区页面也能访问用户面板和下载栏[/i]"
+        },
+        "Sidebar on right": {
+            "name": "侧边栏靠右显示",
+            "description": "将侧边栏显示在窗口右侧"
+        },
+        "Sidebar only on hover": {
+            "name": "仅悬停时显示侧边栏",
+            "description": "在商店等页面中仅在鼠标悬停时展开侧边栏"
+        },
+        "Sidebar fixed width": {
+            "name": "固定侧边栏宽度",
+            "description": "锁定侧边栏宽度为固定值"
+        },
+        "Sidebar width": {
+            "name": "侧边栏宽度",
+            "description": "固定侧边栏的宽度 \n[i]默认：256px[/i]"
+        },
+        "Friend icon": {
+            "name": "隐藏好友图标",
+            "description": "隐藏游戏列表项上的好友图标"
+        },
+        "Always show download bar": {
+            "name": "始终显示下载栏",
+            "description": "始终显示底部的下载进度栏"
+        },
+        "Wallet balance": {
+            "name": "隐藏钱包余额",
+            "description": "隐藏用户面板中的钱包余额"
+        },
+        "Steam VR button": {
+            "name": "隐藏 Steam VR 按钮",
+            "description": "隐藏用户面板中的 Steam VR 按钮"
+        },
+        "Big Picture Mode button": {
+            "name": "隐藏大屏幕模式按钮",
+            "description": "隐藏用户面板中的大屏幕模式按钮"
+        },
+        "News button": {
+            "name": "隐藏新闻按钮",
+            "description": "隐藏用户面板中的新闻按钮"
+        },
+        "Notification button": {
+            "name": "隐藏通知按钮",
+            "description": "隐藏用户面板中的通知按钮"
+        },
+        "Friend list button": {
+            "name": "隐藏好友列表按钮",
+            "description": "隐藏用户面板中的好友列表按钮"
+        },
+        "Settings button": {
+            "name": "隐藏主题设置按钮",
+            "description": "隐藏用户面板中的 SpaceTheme 设置按钮"
+        },
+        "Font": {
+            "name": "界面字体",
+            "description": "为 Steam 界面更换其他字体",
+            "values": {
+                "Be Vietnam Pro (default)": "Be Vietnam Pro（默认）"
+            }
+        },
+        "Border radius": {
+            "name": "圆角半径",
+            "description": "调整所有界面元素的圆角大小。\n[i]默认：8px[/i]"
+        },
+        "System accent colors": {
+            "name": "使用系统主题色",
+            "description": "用系统强调色替换 SpaceTheme 默认主题色 \n[i]仅适用于 Windows[/i]"
+        },
+        "Scrollbars": {
+            "name": "隐藏滚动条",
+            "description": "隐藏 Steam 界面中的滚动条"
+        },
+        "Mica & Acrylic plugin support": {
+            "name": "Mica 与 Acrylic 插件支持",
+            "description": "适配 Mica 与 Acrylic 透明效果插件 [url=https://steambrew.app/plugin?id=b4c58634419b]https://steambrew.app/plugin?id=b4c58634419b[/url] \n[i]仅在使用默认主题配色时生效[/i]"
+        },
+        "Mica Transparency": {
+            "name": "Mica 透明度",
+            "description": "调整 Mica 效果的透明度。\n[i]默认：50%[/i]"
+        },
+        "Game Overlay": {
+            "name": "概念版游戏内界面",
+            "description": "启用概念设计风格的游戏内覆盖界面（Overlay）"
+        },
+        "Max Width": {
+            "name": "商店最大宽度",
+            "description": "调整商店页面的最大宽度。\n[i]注意：如果宽度调得过低，部分元素可能会错位或显示异常，本主题按默认 1200px 宽度设计。[/i]"
+        },
+        "Tabs Section": {
+            "name": "扩展标签页显示数量",
+            "description": "在“热门新品 / 热销商品 / 热门即将推出 / ...”等标签页区域显示更多游戏"
+        },
+        "Send a Gift Card button": {
+            "name": "隐藏“赠送礼物卡”按钮",
+            "description": "隐藏商店主页中的“赠送礼物卡”按钮"
+        },
+        "Broadcast": {
+            "name": "隐藏直播",
+            "description": "隐藏商店游戏详情页中的直播窗口"
+        },
+        "Info sidebar on right": {
+            "name": "信息侧边栏移至左侧",
+            "description": "将游戏详情页的信息侧边栏从右侧移至左侧"
+        },
+        "Write a Review": {
+            "name": "隐藏“撰写评测”区域",
+            "description": "隐藏商店游戏详情页中的“撰写评测”区域"
+        },
+        "Recommendations": {
+            "name": "隐藏推荐内容",
+            "description": "隐藏购物车页面中的推荐游戏"
+        },
+        "Digital product info": {
+            "name": "隐藏数字产品提示",
+            "description": "隐藏购物车中关于“所购内容为数字产品”的提示信息"
+        },
+        "Follow the creators": {
+            "name": "隐藏“关注创作者”",
+            "description": "隐藏购物车中的“关注创作者”区域"
+        },
+        "Landing Header": {
+            "name": "隐藏顶部横幅",
+            "description": "隐藏点数商店顶部的欢迎横幅（带大金币图标的区域）"
+        },
+        "URL bar": {
+            "name": "隐藏地址栏",
+            "description": "隐藏商店顶部的网址地址栏"
+        },
+        "Footer": {
+            "name": "隐藏页脚",
+            "description": "隐藏页面底部的 Valve / Steam 页脚"
+        },
+        "Steam-Custom-Artworks Support": {
+            "name": "Steam-Custom-Artworks 封面支持",
+            "description": "为 [url=https://spacetheme.net/#steam-custom-artworks]https://spacetheme.net/#steam-custom-artworks[/url] 提供最佳适配支持"
+        },
+        "What's New": {
+            "name": "最新动态",
+            "description": "自定义库主页中的“最新动态”区域显示方式",
+            "values": {
+                "Show": "显示",
+                "Compact": "紧凑",
+                "Hide": "隐藏"
+            }
+        },
+        "Add shelf button": {
+            "name": "隐藏“添加书架”按钮",
+            "description": "隐藏库主页中的“添加书架”按钮"
+        },
+        "Game cover shiny effect": {
+            "name": "隐藏封面光泽效果",
+            "description": "关闭游戏封面上的高光反光效果"
+        },
+        "Darken not installed games": {
+            "name": "未安装游戏封面亮度",
+            "description": "调暗未安装游戏的封面卡片。20% 表示最暗，100% 表示不变暗。\n[i]默认：60%[/i]"
+        },
+        "Darken installed games": {
+            "name": "已安装游戏封面亮度",
+            "description": "调暗已安装游戏的封面卡片。20% 表示最暗，100% 表示不变暗。\n[i]默认：100%[/i]"
+        },
+        "Darken gamepage banner": {
+            "name": "游戏详情页横幅亮度",
+            "description": "调暗已安装游戏详情页的顶部横幅。20% 表示最暗，100% 表示不变暗。\n[i]默认：100%[/i]"
+        },
+        "Banner position": {
+            "name": "横幅对齐位置",
+            "description": "更改游戏详情页横幅的对齐位置（对所有横幅生效）",
+            "values": {
+                "Left": "居左",
+                "Middle (default)": "居中（默认）",
+                "Right": "居右"
+            }
+        },
+        "Bigger banner": {
+            "name": "增大顶部横幅",
+            "description": "在游戏详情页中显示更大的顶部横幅"
+        },
+        "Dynamic banner height": {
+            "name": "动态横幅高度",
+            "description": "根据窗口尺寸自适应缩放横幅高度，以保留完整的横幅宽高比"
+        },
+        "Banner Infos": {
+            "name": "仅悬停时显示横幅信息",
+            "description": "仅在鼠标悬停时显示横幅上的信息（如收藏标签、HLTB 插件信息等）"
+        },
+        "Playbar in Banner": {
+            "name": "将操作栏嵌入横幅",
+            "description": "将开始游戏操作栏显示在顶部横幅内"
+        },
+        "Playbar play button only icon": {
+            "name": "开始按钮仅显示图标",
+            "description": "开始/安装按钮中仅显示图标，不显示文字"
+        },
+        "Playbar play button center": {
+            "name": "开始按钮内容居中",
+            "description": "将开始/安装按钮中的文字和图标居中对齐"
+        },
+        "Hide playbar info icons": {
+            "name": "隐藏操作栏信息图标",
+            "description": "隐藏操作栏中游戏时长等信息旁边的图标"
+        },
+        "Always show game infos": {
+            "name": "始终显示游戏信息",
+            "description": "在游戏详情页中始终展开显示游戏信息"
+        },
+        "Game info box artwork": {
+            "name": "隐藏游戏信息框封面图",
+            "description": "隐藏游戏信息框中的封面艺术图"
+        },
+        "Links panel buttons": {
+            "name": "链接栏按钮全宽显示",
+            "description": "将链接面板中的按钮（商店页面、DLC、社区中心等）设为全宽显示"
+        },
+        "Sidebar on left": {
+            "name": "游戏详情页侧栏居左",
+            "description": "将游戏详情页中的信息侧栏从右侧移至左侧"
+        },
+        "Favorite friends status background": {
+            "name": "收藏好友状态背景色",
+            "description": "开启“紧凑型收藏好友区域”时，好友卡片会显示在线/离线/游戏中的状态背景色"
+        },
+        "Hide group chat": {
+            "name": "隐藏群组聊天",
+            "description": "隐藏好友列表中的群组聊天区域"
+        },
+        "VAC-Ban visibility": {
+            "name": "VAC 封禁记录可见性",
+            "description": "隐藏自己个人资料或所有个人资料页面上的 VAC 封禁记录",
+            "values": {
+                "Show": "显示",
+                "For me": "仅隐藏自己的",
+                "For all": "隐藏所有人的"
+            }
+        },
+        "Profile pages header": {
+            "name": "隐藏个人资料页眉",
+            "description": "隐藏社区个人资料相关页面的顶部页眉"
+        }
+    }
+}

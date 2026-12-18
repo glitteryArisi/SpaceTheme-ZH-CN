@@ -1,845 +1,1253 @@
 {
-    "name": "SpaceTheme for Steam",
-    "description": "Theme with a dark aesthetic and modular-inspired look, offering clarity, flexibility, and an enhanced user experience.",
-    "author": "SpaceEnergy",
-    "github": {
-        "owner": "SpaceTheme",
-        "repo_name": "Steam"
-    },
-    "funding": { "kofi": "spacetheme" },
-    "discord_support": { "inviteCodeExcludingLink": "7Zv8Xz3Vzn" },
-    "tags": [ "WIP", "Modular", "Dark", "Customizable"],
-    "header_image": "https://raw.githubusercontent.com/SpaceTheme/Steam/main/.github/assets/banner.webp",
-    "splash_image": "https://raw.githubusercontent.com/SpaceTheme/Steam/main/.github/assets/preview/preview.webp",
-    "Conditions": {
-        "Window Controls": {
-            "description": "Hide the Window Controls (Minimize, Maximize, Close) from the titlebar",
-            "default": "Show",
-            "tab": "General",
-            "section": "Titlebar",
-            "values": {
-                "Show": {},
-                "Show only on hover": {
-                    "TargetCss": { "affects": [".*"], "src": "options/general/windowControls/showOnHover.css" }
+    "name":  "SpaceTheme for Steam",
+    "description":  "深色美学与模块化风格的 Steam 主题，界面清晰、高度可定制，带来更出色的使用体验。",
+    "author":  "SpaceEnergy",
+    "github":  {
+                   "owner":  "SpaceTheme",
+                   "repo_name":  "Steam"
+               },
+    "funding":  {
+                    "kofi":  "spacetheme"
                 },
-                "Hide": {
-                    "TargetCss": { "affects": [".*"], "src": "options/general/windowControls/hide.css" }
-                }
-            }
-        },
-        "Navigation buttons": {
-            "description": "Hide Navigation buttons",
-            "default": "no",
-            "tab": "General",
-            "section": "Titlebar",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["^Steam$"], "src": "options/general/navigationButtons.css" }
-                }
-            }
-        },
+    "discord_support":  {
+                            "inviteCodeExcludingLink":  "7Zv8Xz3Vzn"
+                        },
+    "tags":  [
+                 "开发中",
+                 "模块化",
+                 "深色",
+                 "可自定义"
+             ],
+    "header_image":  "https://raw.githubusercontent.com/SpaceTheme/Steam/main/.github/assets/banner.webp",
+    "splash_image":  "https://raw.githubusercontent.com/SpaceTheme/Steam/main/.github/assets/preview/preview.webp",
+    "Conditions":  {
+                       "窗口控制按钮":  {
+                                      "description":  "控制标题栏中窗口按钮（最小化、最大化、关闭）的显示方式",
+                                      "default":  "显示",
+                                      "tab":  "常规",
+                                      "section":  "标题栏",
+                                      "values":  {
+                                                     "显示":  {
 
-        "Always show sidebar": {
-            "description": "Always show the sidebar don't matter on which page \n[i]If you have this option disabled, the userpanel and download bar only show when you in library. I recommend to enable then the \"Sidebar only on hover\" option, to still have access to the userpanel and download bar in the store and community[/i]",
-            "default": "yes",
-            "tab": "General",
-            "section": "Sidebar",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["^Steam$"], "src": "options/general/alwaysShowSidebar.css" }
-                }
-            }
-        },
-        "Sidebar on right": {
-            "description": "Show the sidebar on the right side",
-            "default": "no",
-            "tab": "General",
-            "section": "Sidebar",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["^Steam$"], "src": "options/general/sidebarOnRight.css" }
-                }
-            }
-        },
-        "Sidebar only on hover": {
-            "description": "Shows only the sidebar in the store on hover",
-            "default": "no",
-            "tab": "General",
-            "section": "Sidebar",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["^Steam$"], "src": "options/general/showSidebarOnHover.css" }
-                }
-            }
-        },
-        "Sidebar fixed width": {
-            "description": "This fixes the sidebar width",
-            "default": "no",
-            "tab": "General",
-            "section": "Sidebar",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["^Steam$"], "src": "options/general/fixedSidebar.css" }
-                }
-            }
-        },
-        "Sidebar width": {
-            "description": "The width of the fixed sidebar \n[i]Default: 256px[/i]",
-            "default": 256,
-            "tab": "General",
-            "section": "Sidebar",
-            "slider": {
-                "cssVariable": "--st-fixed-sidebar-width",
-                "min": 256,
-                "max": 1600,
-                "step": 1,
-                "unit": "px"
-            }
-        },
-        "Friend icon": {
-            "description": "Hide the friend icon from the game item",
-            "default": "no",
-            "tab": "General",
-            "section": "Sidebar",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["^Steam$"], "src": "options/general/friendIcon.css" }
-                }
-            }
-        },
-        "Always show download bar": {
-            "description": "Always show the download bar",
-            "default": "no",
-            "tab": "General",
-            "section": "Sidebar",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["^Steam$"], "src": "options/general/alwaysShowDownloadbar.css" }
-                }
-            }
-        },
+                                                            },
+                                                     "仅悬停时显示":  {
+                                                                    "TargetCss":  {
+                                                                                      "affects":  [
+                                                                                                      ".*"
+                                                                                                  ],
+                                                                                      "src":  "options/general/windowControls/showOnHover.css"
+                                                                                  }
+                                                                },
+                                                     "隐藏":  {
+                                                                "TargetCss":  {
+                                                                                  "affects":  [
+                                                                                                  ".*"
+                                                                                              ],
+                                                                                  "src":  "options/general/windowControls/hide.css"
+                                                                              }
+                                                            }
+                                                 }
+                                  },
+                       "隐藏导航按钮":  {
+                                      "description":  "隐藏标题栏中的前进/后退导航按钮",
+                                      "default":  "no",
+                                      "tab":  "常规",
+                                      "section":  "标题栏",
+                                      "values":  {
+                                                     "no":  {
 
-        "Wallet balance": {
-            "description": "Hide wallet balance",
-            "default": "no",
-            "tab": "General",
-            "section": "Userpanel",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["^Steam$"], "src": "options/general/walletBalance.css" }
-                }
-            }
-        },
-        "Steam VR button": {
-            "description": "Hide Steam VR button from userpanel",
-            "default": "no",
-            "tab": "General",
-            "section": "Userpanel",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["^Steam$"], "src": "options/general/userpanel/buttons/steamVr.css" }
-                }
-            }
-        },
-        "Big Picture Mode button": {
-            "description": "Hide Big Picture Mode button from userpanel",
-            "default": "no",
-            "tab": "General",
-            "section": "Userpanel",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["^Steam$"], "src": "options/general/userpanel/buttons/bpm.css" }
-                }
-            }
-        },
-        "News button": {
-            "description": "Hide News button from userpanel",
-            "default": "no",
-            "tab": "General",
-            "section": "Userpanel",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["^Steam$"], "src": "options/general/userpanel/buttons/news.css" }
-                }
-            }
-        },
-        "Notification button": {
-            "description": "Hide Notification button from userpanel",
-            "default": "no",
-            "tab": "General",
-            "section": "Userpanel",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["^Steam$"], "src": "options/general/userpanel/buttons/notification.css" }
-                }
-            }
-        },
-        "Friend list button": {
-            "description": "Hide Friend list button from userpanel",
-            "default": "no",
-            "tab": "General",
-            "section": "Userpanel",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["^Steam$"], "src": "options/general/userpanel/buttons/friendList.css" }
-                }
-            }
-        },
-        "Settings button": {
-            "description": "Hide Settings button from userpanel",
-            "default": "no",
-            "tab": "General",
-            "section": "Userpanel",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["^Steam$"], "src": "options/general/userpanel/buttons/stSettings.css" }
-                }
-            }
-        },
+                                                            },
+                                                     "yes":  {
+                                                                 "TargetCss":  {
+                                                                                   "affects":  [
+                                                                                                   "^Steam$"
+                                                                                               ],
+                                                                                   "src":  "options/general/navigationButtons.css"
+                                                                               }
+                                                             }
+                                                 }
+                                  },
+                       "始终显示侧边栏":  {
+                                       "description":  "无论当前处于哪个页面都始终显示侧边栏 \n[i]如果关闭此选项，用户面板和下载栏仅在“库”页面中显示。建议同时开启“仅悬停时显示侧边栏”，以便在商店和社区页面也能访问用户面板和下载栏[/i]",
+                                       "default":  "yes",
+                                       "tab":  "常规",
+                                       "section":  "侧边栏",
+                                       "values":  {
+                                                      "no":  {
 
-        "Font": {
-            "description": "Use a different font for the SteamUI",
-            "default": "Be Vietnam Pro (default)",
-            "tab": "General",
-            "section": "Other",
-            "values": {
-                "Be Vietnam Pro (default)": {
-                    "TargetCss": { "affects": [".*"], "src": "options/fonts/beVietnamPro.css" }
-                },
-                "Arial": {
-                    "TargetCss": { "affects": [".*"], "src": "options/fonts/arial.css" }
-                },
-                "Gluten": {
-                    "TargetCss": { "affects": [".*"], "src": "options/fonts/gluten.css" }
-                },
-                "Montserrat": {
-                    "TargetCss": { "affects": [".*"], "src": "options/fonts/montserrat.css" }
-                },
-                "Google Sans": {
-                    "TargetCss": { "affects": [".*"], "src": "options/fonts/googleSans.css" }
-                },
-                "Quicksand": {
-                    "TargetCss": { "affects": [".*"], "src": "options/fonts/quicksand.css" }
-                },
-                "Roboto": {
-                    "TargetCss": { "affects": [".*"], "src": "options/fonts/roboto.css" }
-                },
-                "Source Code Pro": {
-                    "TargetCss": { "affects": [".*"], "src": "options/fonts/sourceCodePro.css" }
-                },
-                "Ubuntu": {
-                    "TargetCss": { "affects": [".*"], "src": "options/fonts/ubuntu.css" }
-                }
-            }
-        },
-        "Border radius": {
-            "description": "This changes the border radius of all elements. \n[i]Default: 8px[/i]",
-            "default": 8,
-            "tab": "General",
-            "section": "Other",
-            "slider": {
-                "cssVariable": "--st-border-radius",
-                "min": 0,
-                "max": 16,
-                "step": 1,
-                "unit": "px"
-            }
-        },
-        "System accent colors": {
-            "description": "Replaces the SpaceTheme accent colors with your system accent colors \n[i]Only works on Windows[/i]",
-            "default": "no",
-            "tab": "General",
-            "section": "Other",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": [".*"], "src": "options/general/systemAccent.css" }
-                }
-            }
-        },
-        "Scrollbars": {
-            "description": "Hides the scrollbars in the SteamUI",
-            "default": "no",
-            "tab": "General",
-            "section": "Other",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": [".*"], "src": "options/general/hideScrollbars.css" }
-                }
-            }
-        },
-        "Mica & Acrylic plugin support": {
-            "description": "Support for Mica and Acrylic plugin [url=https://steambrew.app/plugin?id=b4c58634419b]https://steambrew.app/plugin?id=b4c58634419b[/url] \n[i]Only works with the standard theme colors[/i]",
-            "default": "no",
-            "tab": "General",
-            "section": "Other",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": [".*"], "src": "src/css/plugins/dwmx.css" }
-                }
-            }
-        },
-        "Mica Transparency": {
-            "description": "This changes the transparency of the Mica effect. \n[i]Default: 50%[/i]",
-            "default": 50,
-            "tab": "General",
-            "section": "Other",
-            "slider": {
-                "cssVariable": "--st-mica-transparency",
-                "min": 20,
-                "max": 100,
-                "step": 10,
-                "unit": "%"
-            }
-        },
+                                                             },
+                                                      "yes":  {
+                                                                  "TargetCss":  {
+                                                                                    "affects":  [
+                                                                                                    "^Steam$"
+                                                                                                ],
+                                                                                    "src":  "options/general/alwaysShowSidebar.css"
+                                                                                }
+                                                              }
+                                                  }
+                                   },
+                       "侧边栏靠右显示":  {
+                                       "description":  "将侧边栏显示在窗口右侧",
+                                       "default":  "no",
+                                       "tab":  "常规",
+                                       "section":  "侧边栏",
+                                       "values":  {
+                                                      "no":  {
 
-        "Game Overlay": {
-            "description": "Game Overlay from the concept",
-            "default": "no",
-            "tab": "General",
-            "section": "Experimental",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["^SP Overlay:"], "src": "src/css/overlay.custom.css" },
-                    "TargetJs": { "affects": [".*"], "src": "src/js/overlay.js" }
-                }
-            }
-        },
+                                                             },
+                                                      "yes":  {
+                                                                  "TargetCss":  {
+                                                                                    "affects":  [
+                                                                                                    "^Steam$"
+                                                                                                ],
+                                                                                    "src":  "options/general/sidebarOnRight.css"
+                                                                                }
+                                                              }
+                                                  }
+                                   },
+                       "仅悬停时显示侧边栏":  {
+                                         "description":  "在商店等页面中仅在鼠标悬停时展开侧边栏",
+                                         "default":  "no",
+                                         "tab":  "常规",
+                                         "section":  "侧边栏",
+                                         "values":  {
+                                                        "no":  {
 
+                                                               },
+                                                        "yes":  {
+                                                                    "TargetCss":  {
+                                                                                      "affects":  [
+                                                                                                      "^Steam$"
+                                                                                                  ],
+                                                                                      "src":  "options/general/showSidebarOnHover.css"
+                                                                                  }
+                                                                }
+                                                    }
+                                     },
+                       "固定侧边栏宽度":  {
+                                       "description":  "锁定侧边栏宽度为固定值",
+                                       "default":  "no",
+                                       "tab":  "常规",
+                                       "section":  "侧边栏",
+                                       "values":  {
+                                                      "no":  {
 
-        "Max Width": {
-            "description": "This changes the width of the store. \n[i]Please note that if your lower the width too much, some elements might look weird or be misplaced, the theme is designed for the default width of 1200px.[/i]",
-            "default": 1200,
-            "tab": "Store",
-            "section": "Pinned",
-            "slider": {
-                "cssVariable": "--st-store-max-width",
-                "min": 960,
-                "max": 1200,
-                "step": 20,
-                "unit": "px"
-            }
-        },
+                                                             },
+                                                      "yes":  {
+                                                                  "TargetCss":  {
+                                                                                    "affects":  [
+                                                                                                    "^Steam$"
+                                                                                                ],
+                                                                                    "src":  "options/general/fixedSidebar.css"
+                                                                                }
+                                                              }
+                                                  }
+                                   },
+                       "侧边栏宽度":  {
+                                     "description":  "固定侧边栏的宽度 \n[i]默认：256px[/i]",
+                                     "default":  256,
+                                     "tab":  "常规",
+                                     "section":  "侧边栏",
+                                     "slider":  {
+                                                    "cssVariable":  "--st-fixed-sidebar-width",
+                                                    "min":  256,
+                                                    "max":  1600,
+                                                    "step":  1,
+                                                    "unit":  "px"
+                                                }
+                                 },
+                       "隐藏好友图标":  {
+                                      "description":  "隐藏游戏列表项上的好友图标",
+                                      "default":  "no",
+                                      "tab":  "常规",
+                                      "section":  "侧边栏",
+                                      "values":  {
+                                                     "no":  {
 
-        "Tabs Section": {
-            "description": "Show more games in the \"Popular New Releases/Top Sellers/Popular Upcoming/...\" tabs section",
-            "default": "no",
-            "tab": "Store",
-            "section": "Home",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["https://.*\\.steampowered\\.com(/.*)?"], "src": "options/store/home/tabsSection.css" }
-                }
-            }
-        },
-        "Send a Gift Card button": {
-            "description": "Hide the Send a Gift Card button",
-            "default": "no",
-            "tab": "Store",
-            "section": "Home",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["https://.*\\.steampowered\\.com(/.*)?"], "src": "options/store/home/giftCardButton.css" }
-                }
-            }
-        },
+                                                            },
+                                                     "yes":  {
+                                                                 "TargetCss":  {
+                                                                                   "affects":  [
+                                                                                                   "^Steam$"
+                                                                                               ],
+                                                                                   "src":  "options/general/friendIcon.css"
+                                                                               }
+                                                             }
+                                                 }
+                                  },
+                       "始终显示下载栏":  {
+                                       "description":  "始终显示底部的下载进度栏",
+                                       "default":  "no",
+                                       "tab":  "常规",
+                                       "section":  "侧边栏",
+                                       "values":  {
+                                                      "no":  {
 
-        "Broadcast": {
-            "description": "Hide broadcasts on the store gamepage",
-            "default": "no",
-            "tab": "Store",
-            "section": "Gamepage",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["https://.*\\.steampowered\\.com(/.*)?"], "src": "options/store/gamepage/broadcast.css" }
-                }
-            }
-        },
-        "Info sidebar on right": {
-            "description": "Changes the info sidebar from right to left",
-            "default": "no",
-            "tab": "Store",
-            "section": "Gamepage",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["https://.*\\.steampowered\\.com(/.*)?"], "src": "options/store/gamepage/broadcast.css" }
-                }
-            }
-        },
-        "Write a Review": {
-            "description": "Hide the Write a Review section",
-            "default": "no",
-            "tab": "Store",
-            "section": "Gamepage",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["https://.*\\.steampowered\\.com(/.*)?"], "src": "options/store/gamepage/writeReview.css" }
-                }
-            }
-        },
+                                                             },
+                                                      "yes":  {
+                                                                  "TargetCss":  {
+                                                                                    "affects":  [
+                                                                                                    "^Steam$"
+                                                                                                ],
+                                                                                    "src":  "options/general/alwaysShowDownloadbar.css"
+                                                                                }
+                                                              }
+                                                  }
+                                   },
+                       "隐藏钱包余额":  {
+                                      "description":  "隐藏用户面板中的钱包余额",
+                                      "default":  "no",
+                                      "tab":  "常规",
+                                      "section":  "用户面板",
+                                      "values":  {
+                                                     "no":  {
 
-        "Recommendations": {
-            "description": "Hide recommendations in the cart",
-            "default": "no",
-            "tab": "Store",
-            "section": "Cart",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["https://.*\\.steampowered\\.com(/.*)?"], "src": "options/store/cart/recommendations.css" }
-                }
-            }
-        },
-        "Digital product info": {
-            "description": "Hides the info that the purchase is a digital product",
-            "default": "no",
-            "tab": "Store",
-            "section": "Cart",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["https://.*\\.steampowered\\.com(/.*)?"], "src": "options/store/cart/digidalProductInfo.css" }
-                }
-            }
-        },
-        "Follow the creators": {
-            "description": "Hide Follow the creators",
-            "default": "no",
-            "tab": "Store",
-            "section": "Cart",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["https://.*\\.steampowered\\.com(/.*)?"], "src": "options/store/cart/followCreators.css" }
-                }
-            }
-        },
+                                                            },
+                                                     "yes":  {
+                                                                 "TargetCss":  {
+                                                                                   "affects":  [
+                                                                                                   "^Steam$"
+                                                                                               ],
+                                                                                   "src":  "options/general/walletBalance.css"
+                                                                               }
+                                                             }
+                                                 }
+                                  },
+                       "隐藏 Steam VR 按钮":  {
+                                              "description":  "隐藏用户面板中的 Steam VR 按钮",
+                                              "default":  "no",
+                                              "tab":  "常规",
+                                              "section":  "用户面板",
+                                              "values":  {
+                                                             "no":  {
 
-        "Landing Header": {
-            "description": "Hide the landing header (this with the big coin)",
-            "default": "no",
-            "tab": "Store",
-            "section": "Points Shop",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["https://.*\\.steampowered\\.com(/.*)?"], "src": "options/store/pointshop/header.css" }
-                }
-            }
-        },
+                                                                    },
+                                                             "yes":  {
+                                                                         "TargetCss":  {
+                                                                                           "affects":  [
+                                                                                                           "^Steam$"
+                                                                                                       ],
+                                                                                           "src":  "options/general/userpanel/buttons/steamVr.css"
+                                                                                       }
+                                                                     }
+                                                         }
+                                          },
+                       "隐藏大屏幕模式按钮":  {
+                                         "description":  "隐藏用户面板中的大屏幕模式按钮",
+                                         "default":  "no",
+                                         "tab":  "常规",
+                                         "section":  "用户面板",
+                                         "values":  {
+                                                        "no":  {
 
-        "URL bar": {
-            "description": "Hide URL bar",
-            "default": "no",
-            "tab": "Store",
-            "section": "Other",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["^Steam$"], "src": "options/store/urlBar.css" }
-                }
-            }
-        },
-        "Footer": {
-            "description": "Hide Valve/Steam footer",
-            "default": "no",
-            "tab": "Store",
-            "section": "Other",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": [".*"], "src": "options/store/footer.css" }
-                }
-            }
-        },
+                                                               },
+                                                        "yes":  {
+                                                                    "TargetCss":  {
+                                                                                      "affects":  [
+                                                                                                      "^Steam$"
+                                                                                                  ],
+                                                                                      "src":  "options/general/userpanel/buttons/bpm.css"
+                                                                                  }
+                                                                }
+                                                    }
+                                     },
+                       "隐藏新闻按钮":  {
+                                      "description":  "隐藏用户面板中的新闻按钮",
+                                      "default":  "no",
+                                      "tab":  "常规",
+                                      "section":  "用户面板",
+                                      "values":  {
+                                                     "no":  {
 
+                                                            },
+                                                     "yes":  {
+                                                                 "TargetCss":  {
+                                                                                   "affects":  [
+                                                                                                   "^Steam$"
+                                                                                               ],
+                                                                                   "src":  "options/general/userpanel/buttons/news.css"
+                                                                               }
+                                                             }
+                                                 }
+                                  },
+                       "隐藏通知按钮":  {
+                                      "description":  "隐藏用户面板中的通知按钮",
+                                      "default":  "no",
+                                      "tab":  "常规",
+                                      "section":  "用户面板",
+                                      "values":  {
+                                                     "no":  {
 
+                                                            },
+                                                     "yes":  {
+                                                                 "TargetCss":  {
+                                                                                   "affects":  [
+                                                                                                   "^Steam$"
+                                                                                               ],
+                                                                                   "src":  "options/general/userpanel/buttons/notification.css"
+                                                                               }
+                                                             }
+                                                 }
+                                  },
+                       "隐藏好友列表按钮":  {
+                                        "description":  "隐藏用户面板中的好友列表按钮",
+                                        "default":  "no",
+                                        "tab":  "常规",
+                                        "section":  "用户面板",
+                                        "values":  {
+                                                       "no":  {
 
-        "Steam-Custom-Artworks Support": {
-            "description": "The best support for [url=https://spacetheme.net/#steam-custom-artworks]https://spacetheme.net/#steam-custom-artworks[/url]",
-            "default": "no",
-            "tab": "Library",
-            "section": "Pinned",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["^Steam$"], "src": "options/library/customArtwork.css" }
-                }
-            }
-        },
+                                                              },
+                                                       "yes":  {
+                                                                   "TargetCss":  {
+                                                                                     "affects":  [
+                                                                                                     "^Steam$"
+                                                                                                 ],
+                                                                                     "src":  "options/general/userpanel/buttons/friendList.css"
+                                                                                 }
+                                                               }
+                                                   }
+                                    },
+                       "隐藏主题设置按钮":  {
+                                        "description":  "隐藏用户面板中的 SpaceTheme 设置按钮",
+                                        "default":  "no",
+                                        "tab":  "常规",
+                                        "section":  "用户面板",
+                                        "values":  {
+                                                       "no":  {
 
-        "What's New": {
-            "description": "Customize the What's New section",
-            "default": "Compact",
-            "tab": "Library",
-            "section": "Home",
-            "values": {
-                "Show": {},
-                "Compact": {
-                    "TargetCss": { "affects": ["^Steam$"], "src": "options/library/home/whatsNew/compact.css" }
-                },
-                "Hide": {
-                    "TargetCss": { "affects": ["^Steam$"], "src": "options/library/home/whatsNew/hide.css" }
-                }
-            }
-        },
-        "Add shelf button": {
-            "description": "Hide Add shelf button in Library",
-            "default": "no",
-            "tab": "Library",
-            "section": "Home",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["^Steam$"], "src": "options/library/home/addShelf.css" }
-                }
-            }
-        },
-        "Game cover shiny effect": {
-            "description": "Hide shiny effect on game covers",
-            "default": "no",
-            "tab": "Library",
-            "section": "Home",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["^Steam$"], "src": "options/library/home/shinyEffect.css" }
-                }
-            }
-        },
-        "Darken not installed games": {
-            "description": "Darkens game cards when they are not installed. 20% means darken 100% no darken \n[i]Default: 60%[/i]",
-            "default": 60,
-            "tab": "Library",
-            "section": "Home",
-            "slider": {
-                "cssVariable": "--st-darken-not-installed",
-                "min": 20,
-                "max": 100,
-                "step": 10,
-                "unit": "%"
-            }
-        },
-        "Darken installed games": {
-            "description": "Darkens game cards when they are installed. 20% means darken 100% no darken \n[i]Default: 100%[/i]",
-            "default": 100,
-            "tab": "Library",
-            "section": "Home",
-            "slider": {
-                "cssVariable": "--st-darken-installed",
-                "min": 20,
-                "max": 100,
-                "step": 10,
-                "unit": "%"
-            }
-        },
+                                                              },
+                                                       "yes":  {
+                                                                   "TargetCss":  {
+                                                                                     "affects":  [
+                                                                                                     "^Steam$"
+                                                                                                 ],
+                                                                                     "src":  "options/general/userpanel/buttons/stSettings.css"
+                                                                                 }
+                                                               }
+                                                   }
+                                    },
+                       "界面字体":  {
+                                    "description":  "为 Steam 界面更换其他字体",
+                                    "default":  "Be Vietnam Pro（默认）",
+                                    "tab":  "常规",
+                                    "section":  "其他",
+                                    "values":  {
+                                                   "Be Vietnam Pro（默认）":  {
+                                                                              "TargetCss":  {
+                                                                                                "affects":  [
+                                                                                                                ".*"
+                                                                                                            ],
+                                                                                                "src":  "options/fonts/beVietnamPro.css"
+                                                                                            }
+                                                                          },
+                                                   "Arial":  {
+                                                                 "TargetCss":  {
+                                                                                   "affects":  [
+                                                                                                   ".*"
+                                                                                               ],
+                                                                                   "src":  "options/fonts/arial.css"
+                                                                               }
+                                                             },
+                                                   "Gluten":  {
+                                                                  "TargetCss":  {
+                                                                                    "affects":  [
+                                                                                                    ".*"
+                                                                                                ],
+                                                                                    "src":  "options/fonts/gluten.css"
+                                                                                }
+                                                              },
+                                                   "Montserrat":  {
+                                                                      "TargetCss":  {
+                                                                                        "affects":  [
+                                                                                                        ".*"
+                                                                                                    ],
+                                                                                        "src":  "options/fonts/montserrat.css"
+                                                                                    }
+                                                                  },
+                                                   "Google Sans":  {
+                                                                       "TargetCss":  {
+                                                                                         "affects":  [
+                                                                                                         ".*"
+                                                                                                     ],
+                                                                                         "src":  "options/fonts/googleSans.css"
+                                                                                     }
+                                                                   },
+                                                   "Quicksand":  {
+                                                                     "TargetCss":  {
+                                                                                       "affects":  [
+                                                                                                       ".*"
+                                                                                                   ],
+                                                                                       "src":  "options/fonts/quicksand.css"
+                                                                                   }
+                                                                 },
+                                                   "Roboto":  {
+                                                                  "TargetCss":  {
+                                                                                    "affects":  [
+                                                                                                    ".*"
+                                                                                                ],
+                                                                                    "src":  "options/fonts/roboto.css"
+                                                                                }
+                                                              },
+                                                   "Source Code Pro":  {
+                                                                           "TargetCss":  {
+                                                                                             "affects":  [
+                                                                                                             ".*"
+                                                                                                         ],
+                                                                                             "src":  "options/fonts/sourceCodePro.css"
+                                                                                         }
+                                                                       },
+                                                   "Ubuntu":  {
+                                                                  "TargetCss":  {
+                                                                                    "affects":  [
+                                                                                                    ".*"
+                                                                                                ],
+                                                                                    "src":  "options/fonts/ubuntu.css"
+                                                                                }
+                                                              }
+                                               }
+                                },
+                       "圆角半径":  {
+                                    "description":  "调整所有界面元素的圆角大小。\n[i]默认：8px[/i]",
+                                    "default":  8,
+                                    "tab":  "常规",
+                                    "section":  "其他",
+                                    "slider":  {
+                                                   "cssVariable":  "--st-border-radius",
+                                                   "min":  0,
+                                                   "max":  16,
+                                                   "step":  1,
+                                                   "unit":  "px"
+                                               }
+                                },
+                       "使用系统主题色":  {
+                                       "description":  "用系统强调色替换 SpaceTheme 默认主题色 \n[i]仅适用于 Windows[/i]",
+                                       "default":  "no",
+                                       "tab":  "常规",
+                                       "section":  "其他",
+                                       "values":  {
+                                                      "no":  {
 
-        "Darken gamepage banner": {
-            "description": "Darkens game banners when they are installed. 20% means darken 100% no darken \n[i]Default: 100%[/i]",
-            "default": 100,
-            "tab": "Library",
-            "section": "Gamepage",
-            "slider": {
-                "cssVariable": "--st-darken-banner",
-                "min": 20,
-                "max": 100,
-                "step": 10,
-                "unit": "%"
-            }
-        },
-        "Banner position": {
-            "description": "Change the position of the banner (applies to all banners)",
-            "default": "Middle (default)",
-            "tab": "Library",
-            "section": "Gamepage",
-            "values": {
-                "Left": {
-                    "TargetCss": { "affects": ["^Steam$"], "src": "options/library/gamepage/bannerPosition/left.css" }
-                },
-                "Middle (default)": {},
-                "Right": {
-                    "TargetCss": { "affects": ["^Steam$"], "src": "options/library/gamepage/bannerPosition/right.css" }
-                }
-            }
-        },
-        "Bigger banner": {
-            "description": "Bigger banner on the game page",
-            "default": "no",
-            "tab": "Library",
-            "section": "Gamepage",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["^Steam$"], "src": "options/library/gamepage/biggerBanner.css" }
-                }
-            }
-        },
-        "Dynamic banner height": {
-            "description": "Scale gamepage banner height with window size to preserve full banner aspect ratio",
-            "default": "no",
-            "tab": "Library",
-            "section": "Gamepage",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["^Steam$"], "src": "options/library/gamepage/dynamicBannerHeight.css" }
-                }
-            }
-        },
-        "Banner Infos": {
-            "description": "Only show banner infos (collection, hltb plugin infos) on hover",
-            "default": "no",
-            "tab": "Library",
-            "section": "Gamepage",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["^Steam$"], "src": "options/library/gamepage/showBannerInfosOnHover.css" }
-                }
-            }
-        },
-        "Playbar in Banner": {
-            "description": "Show playbar in banner",
-            "default": "no",
-            "tab": "Library",
-            "section": "Gamepage",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["^Steam$"], "src": "options/library/gamepage/playbarInBanner.css" }
-                }
-            }
-        },
-        "Playbar play button only icon": {
-            "description": "Show only the icon in the play/install button",
-            "default": "no",
-            "tab": "Library",
-            "section": "Gamepage",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["^Steam$"], "src": "options/library/gamepage/playbarOnlyIconPlayButton.css" }
-                }
-            }
-        },
-        "Playbar play button center": {
-            "description": "Center text and icon in the play/install button",
-            "default": "no",
-            "tab": "Library",
-            "section": "Gamepage",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["^Steam$"], "src": "options/library/gamepage/playbarCenterPlayButton.css" }
-                }
-            }
-        },
-        "Hide playbar info icons": {
-            "description": "Hides the icons that are displayed in the playbar for the infos like playtime/...",
-            "default": "yes",
-            "tab": "Library",
-            "section": "Gamepage",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["^Steam$"], "src": "options/library/gamepage/hideIconsInPlayPanel.css" }
-                }
-            }
-        },
-        "Always show game infos": {
-            "description": "Always show game infos on the game page",
-            "default": "no",
-            "tab": "Library",
-            "section": "Gamepage",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["^Steam$"], "src": "options/library/gamepage/alwaysShowGameInfo.css"}
-                }
-            }
-        },
-        "Game info box artwork": {
-            "description": "Hide Artwork in game info box",
-            "default": "no",
-            "tab": "Library",
-            "section": "Gamepage",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["^Steam$"], "src": "options/library/gamepage/gameInfoArtwork.css"}
-                }
-            }
-        },
-        "Links panel buttons": {
-            "description": "Show the links in the links panel (Store Page, DLC, Community Hub, ...) in full width",
-            "default": "no",
-            "tab": "Library",
-            "section": "Gamepage",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["^Steam$"], "src": "options/library/gamepage/linksButtonFullWidth.css"}
-                }
-            }
-        },
-        "Sidebar on left": {
-            "description": "Changes the sidebar on the game page from right to left",
-            "default": "no",
-            "tab": "Library",
-            "section": "Gamepage",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["^Steam$"], "src": "options/library/gamepage/sidebarLeft.css" }
-                }
-            }
-        },
+                                                             },
+                                                      "yes":  {
+                                                                  "TargetCss":  {
+                                                                                    "affects":  [
+                                                                                                    ".*"
+                                                                                                ],
+                                                                                    "src":  "options/general/systemAccent.css"
+                                                                                }
+                                                              }
+                                                  }
+                                   },
+                       "隐藏滚动条":  {
+                                     "description":  "隐藏 Steam 界面中的滚动条",
+                                     "default":  "no",
+                                     "tab":  "常规",
+                                     "section":  "其他",
+                                     "values":  {
+                                                    "no":  {
 
+                                                           },
+                                                    "yes":  {
+                                                                "TargetCss":  {
+                                                                                  "affects":  [
+                                                                                                  ".*"
+                                                                                              ],
+                                                                                  "src":  "options/general/hideScrollbars.css"
+                                                                              }
+                                                            }
+                                                }
+                                 },
+                       "Mica 与 Acrylic 插件支持":  {
+                                                   "description":  "适配 Mica 与 Acrylic 透明效果插件 [url=https://steambrew.app/plugin?id=b4c58634419b]https://steambrew.app/plugin?id=b4c58634419b[/url] \n[i]仅在使用默认主题配色时生效[/i]",
+                                                   "default":  "no",
+                                                   "tab":  "常规",
+                                                   "section":  "其他",
+                                                   "values":  {
+                                                                  "no":  {
 
-        "Favorite friends status background": {
-            "description": "When the \"Compact favorite friends area\" is on then the cards will show a status background so you know if the user is online/offline/ingame",
-            "default": "yes",
-            "tab": "Friends & Chat",
-            "section": "Firends list",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": [".friendsui-container"], "src": "options/friendsAndChat/list/compactFavFriendsStatusBackground.css" }
-                }
-            }
-        },
-        "Hide group chat": {
-            "description": "Hides the group chat section in the friends list",
-            "default": "no",
-            "tab": "Friends & Chat",
-            "section": "Firends list",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": [".friendsui-container"], "src": "options/friendsAndChat/list/hideGroupChats.css" }
-                }
-            }
-        },
+                                                                         },
+                                                                  "yes":  {
+                                                                              "TargetCss":  {
+                                                                                                "affects":  [
+                                                                                                                ".*"
+                                                                                                            ],
+                                                                                                "src":  "src/css/plugins/dwmx.css"
+                                                                                            }
+                                                                          }
+                                                              }
+                                               },
+                       "Mica 透明度":  {
+                                        "description":  "调整 Mica 效果的透明度。\n[i]默认：50%[/i]",
+                                        "default":  50,
+                                        "tab":  "常规",
+                                        "section":  "其他",
+                                        "slider":  {
+                                                       "cssVariable":  "--st-mica-transparency",
+                                                       "min":  20,
+                                                       "max":  100,
+                                                       "step":  10,
+                                                       "unit":  "%"
+                                                   }
+                                    },
+                       "概念版游戏内界面":  {
+                                        "description":  "启用概念设计风格的游戏内覆盖界面（Overlay）",
+                                        "default":  "no",
+                                        "tab":  "常规",
+                                        "section":  "实验性功能",
+                                        "values":  {
+                                                       "no":  {
 
+                                                              },
+                                                       "yes":  {
+                                                                   "TargetCss":  {
+                                                                                     "affects":  [
+                                                                                                     "^SP Overlay:"
+                                                                                                 ],
+                                                                                     "src":  "src/css/overlay.custom.css"
+                                                                                 },
+                                                                   "TargetJs":  {
+                                                                                    "affects":  [
+                                                                                                    ".*"
+                                                                                                ],
+                                                                                    "src":  "src/js/overlay.js"
+                                                                                }
+                                                               }
+                                                   }
+                                    },
+                       "商店最大宽度":  {
+                                      "description":  "调整商店页面的最大宽度。\n[i]注意：如果宽度调得过低，部分元素可能会错位或显示异常，本主题按默认 1200px 宽度设计。[/i]",
+                                      "default":  1200,
+                                      "tab":  "商店",
+                                      "section":  "置顶",
+                                      "slider":  {
+                                                     "cssVariable":  "--st-store-max-width",
+                                                     "min":  960,
+                                                     "max":  1200,
+                                                     "step":  20,
+                                                     "unit":  "px"
+                                                 }
+                                  },
+                       "扩展标签页显示数量":  {
+                                         "description":  "在“热门新品 / 热销商品 / 热门即将推出 / ...”等标签页区域显示更多游戏",
+                                         "default":  "no",
+                                         "tab":  "商店",
+                                         "section":  "主页",
+                                         "values":  {
+                                                        "no":  {
 
-        "VAC-Ban visibility": {
-            "description": "Hide the VAC ban from your profile or on all profiles",
-            "default": "Show",
-            "tab": "Community",
-            "section": "Profile",
-            "values": {
-                "Show": {},
-                "For me": {
-                    "TargetCss": { "affects": ["https://steamcommunity\\.com(/.*)?"], "src": "options/community/vacBan/me.css" }
-                },
-                "For all": {
-                    "TargetCss": { "affects": ["https://steamcommunity\\.com(/.*)?"], "src": "options/community/vacBan/all.css" }
-                }
-            }
-        },
+                                                               },
+                                                        "yes":  {
+                                                                    "TargetCss":  {
+                                                                                      "affects":  [
+                                                                                                      "https://.*\\.steampowered\\.com(/.*)?"
+                                                                                                  ],
+                                                                                      "src":  "options/store/home/tabsSection.css"
+                                                                                  }
+                                                                }
+                                                    }
+                                     },
+                       "隐藏“赠送礼物卡”按钮":  {
+                                           "description":  "隐藏商店主页中的“赠送礼物卡”按钮",
+                                           "default":  "no",
+                                           "tab":  "商店",
+                                           "section":  "主页",
+                                           "values":  {
+                                                          "no":  {
 
-        "Profile pages header": {
-            "description": "Hide the profile pages header",
-            "default": "no",
-            "tab": "Community",
-            "section": "Other",
-            "values": {
-                "no": {},
-                "yes": {
-                    "TargetCss": { "affects": ["https://steamcommunity\\.com(/.*)?"], "src": "options/community/profilePagesHeader.css" }
-                }
-            }
-        }
-    },
-    "RootColors": "./src/css/root.css",
-    "Steam-WebKit": "./src/css/webkit.css",
-    "Patches": [
-        {
-            "MatchRegexString": ".*",
-            "TargetCss": "src/css/regular.css",
-            "TargetJs": "src/js/regular.js"
-        },
-        {
-            "MatchRegexString": ".*",
-            "TargetCss": "src/icons/fluent/fluent.css"
-        },
-        {
-            "MatchRegexString": ".*",
-            "TargetJs": "src/js/utils.js"
-        },
-        {
-            "MatchRegexString": "^Steam$",
-            "TargetCss": "src/css/libraryroot.custom.css",
-            "TargetJs": "src/js/libraryroot.custom.js"
-        },
-        {
-            "MatchRegexString": "https://.*\\.steampowered\\.com(/.*)?",
-            "TargetJs": "src/js/webkit.js"
-        },
-        {
-            "MatchRegexString": "https://steamcommunity\\.com(/.*)?",
-            "TargetCss": "src/css/custom/custom.css",
-            "TargetJs": "src/js/webkit.js"
-        },
-        {
-            "MatchRegexString": ".ModalDialogPopup",
-            "TargetCss": "src/css/libraryroot.custom.css",
-            "TargetJs": "src/css/libraryroot.custom.js"
-        },
-        {
-            "MatchRegexString": ".friendsui-container",
-            "TargetCss": "src/css/friends.custom.css",
-            "TargetJs": "src/css/friends.custom.js"
-        },
-        {
-            "MatchRegexString": "Supernav$",
-            "TargetCss": "src/css/menu.custom.css",
-            "TargetJs": "src/js/menu.custom.js"
-        },
-        {
-            "MatchRegexString": "Menu$",
-            "TargetCss": "src/css/menu.custom.css",
-            "TargetJs": "src/js/menu.custom.js"
-        },
-        {
-            "MatchRegexString": "^Steam$",
-            "TargetCss": "src/css/menu.custom.css",
-            "TargetJs": "src/js/menu.custom.js"
-        },
-        {
-			"MatchRegexString": "^notificationtoasts_",
-			"TargetCss": "src/css/notifications.custom.css",
-			"TargetJs": "src/css/notifications.custom.js"
-		},
-        {
-            "MatchRegexString": ".Rp8QOGJ2DypeDniMnRBhr",
-            "TargetCss": "src/css/startupLogin.custom.css"
-        },
-        {
-            "MatchRegexString": "[href=\"/css/gamerecording.css\"]",
-            "TargetCss": "src/css/steam/screenshotManager.css"
-        }
-    ]
+                                                                 },
+                                                          "yes":  {
+                                                                      "TargetCss":  {
+                                                                                        "affects":  [
+                                                                                                        "https://.*\\.steampowered\\.com(/.*)?"
+                                                                                                    ],
+                                                                                        "src":  "options/store/home/giftCardButton.css"
+                                                                                    }
+                                                                  }
+                                                      }
+                                       },
+                       "隐藏直播":  {
+                                    "description":  "隐藏商店游戏详情页中的直播窗口",
+                                    "default":  "no",
+                                    "tab":  "商店",
+                                    "section":  "游戏详情页",
+                                    "values":  {
+                                                   "no":  {
+
+                                                          },
+                                                   "yes":  {
+                                                               "TargetCss":  {
+                                                                                 "affects":  [
+                                                                                                 "https://.*\\.steampowered\\.com(/.*)?"
+                                                                                             ],
+                                                                                 "src":  "options/store/gamepage/broadcast.css"
+                                                                             }
+                                                           }
+                                               }
+                                },
+                       "信息侧边栏移至左侧":  {
+                                         "description":  "将游戏详情页的信息侧边栏从右侧移至左侧",
+                                         "default":  "no",
+                                         "tab":  "商店",
+                                         "section":  "游戏详情页",
+                                         "values":  {
+                                                        "no":  {
+
+                                                               },
+                                                        "yes":  {
+                                                                    "TargetCss":  {
+                                                                                      "affects":  [
+                                                                                                      "https://.*\\.steampowered\\.com(/.*)?"
+                                                                                                  ],
+                                                                                      "src":  "options/store/gamepage/broadcast.css"
+                                                                                  }
+                                                                }
+                                                    }
+                                     },
+                       "隐藏“撰写评测”区域":  {
+                                          "description":  "隐藏商店游戏详情页中的“撰写评测”区域",
+                                          "default":  "no",
+                                          "tab":  "商店",
+                                          "section":  "游戏详情页",
+                                          "values":  {
+                                                         "no":  {
+
+                                                                },
+                                                         "yes":  {
+                                                                     "TargetCss":  {
+                                                                                       "affects":  [
+                                                                                                       "https://.*\\.steampowered\\.com(/.*)?"
+                                                                                                   ],
+                                                                                       "src":  "options/store/gamepage/writeReview.css"
+                                                                                   }
+                                                                 }
+                                                     }
+                                      },
+                       "隐藏推荐内容":  {
+                                      "description":  "隐藏购物车页面中的推荐游戏",
+                                      "default":  "no",
+                                      "tab":  "商店",
+                                      "section":  "购物车",
+                                      "values":  {
+                                                     "no":  {
+
+                                                            },
+                                                     "yes":  {
+                                                                 "TargetCss":  {
+                                                                                   "affects":  [
+                                                                                                   "https://.*\\.steampowered\\.com(/.*)?"
+                                                                                               ],
+                                                                                   "src":  "options/store/cart/recommendations.css"
+                                                                               }
+                                                             }
+                                                 }
+                                  },
+                       "隐藏数字产品提示":  {
+                                        "description":  "隐藏购物车中关于“所购内容为数字产品”的提示信息",
+                                        "default":  "no",
+                                        "tab":  "商店",
+                                        "section":  "购物车",
+                                        "values":  {
+                                                       "no":  {
+
+                                                              },
+                                                       "yes":  {
+                                                                   "TargetCss":  {
+                                                                                     "affects":  [
+                                                                                                     "https://.*\\.steampowered\\.com(/.*)?"
+                                                                                                 ],
+                                                                                     "src":  "options/store/cart/digidalProductInfo.css"
+                                                                                 }
+                                                               }
+                                                   }
+                                    },
+                       "隐藏“关注创作者”":  {
+                                         "description":  "隐藏购物车中的“关注创作者”区域",
+                                         "default":  "no",
+                                         "tab":  "商店",
+                                         "section":  "购物车",
+                                         "values":  {
+                                                        "no":  {
+
+                                                               },
+                                                        "yes":  {
+                                                                    "TargetCss":  {
+                                                                                      "affects":  [
+                                                                                                      "https://.*\\.steampowered\\.com(/.*)?"
+                                                                                                  ],
+                                                                                      "src":  "options/store/cart/followCreators.css"
+                                                                                  }
+                                                                }
+                                                    }
+                                     },
+                       "隐藏顶部横幅":  {
+                                      "description":  "隐藏点数商店顶部的欢迎横幅（带大金币图标的区域）",
+                                      "default":  "no",
+                                      "tab":  "商店",
+                                      "section":  "点数商店",
+                                      "values":  {
+                                                     "no":  {
+
+                                                            },
+                                                     "yes":  {
+                                                                 "TargetCss":  {
+                                                                                   "affects":  [
+                                                                                                   "https://.*\\.steampowered\\.com(/.*)?"
+                                                                                               ],
+                                                                                   "src":  "options/store/pointshop/header.css"
+                                                                               }
+                                                             }
+                                                 }
+                                  },
+                       "隐藏地址栏":  {
+                                     "description":  "隐藏商店顶部的网址地址栏",
+                                     "default":  "no",
+                                     "tab":  "商店",
+                                     "section":  "其他",
+                                     "values":  {
+                                                    "no":  {
+
+                                                           },
+                                                    "yes":  {
+                                                                "TargetCss":  {
+                                                                                  "affects":  [
+                                                                                                  "^Steam$"
+                                                                                              ],
+                                                                                  "src":  "options/store/urlBar.css"
+                                                                              }
+                                                            }
+                                                }
+                                 },
+                       "隐藏页脚":  {
+                                    "description":  "隐藏页面底部的 Valve / Steam 页脚",
+                                    "default":  "no",
+                                    "tab":  "商店",
+                                    "section":  "其他",
+                                    "values":  {
+                                                   "no":  {
+
+                                                          },
+                                                   "yes":  {
+                                                               "TargetCss":  {
+                                                                                 "affects":  [
+                                                                                                 ".*"
+                                                                                             ],
+                                                                                 "src":  "options/store/footer.css"
+                                                                             }
+                                                           }
+                                               }
+                                },
+                       "Steam-Custom-Artworks 封面支持":  {
+                                                          "description":  "为 [url=https://spacetheme.net/#steam-custom-artworks]https://spacetheme.net/#steam-custom-artworks[/url] 提供最佳适配支持",
+                                                          "default":  "no",
+                                                          "tab":  "库",
+                                                          "section":  "置顶",
+                                                          "values":  {
+                                                                         "no":  {
+
+                                                                                },
+                                                                         "yes":  {
+                                                                                     "TargetCss":  {
+                                                                                                       "affects":  [
+                                                                                                                       "^Steam$"
+                                                                                                                   ],
+                                                                                                       "src":  "options/library/customArtwork.css"
+                                                                                                   }
+                                                                                 }
+                                                                     }
+                                                      },
+                       "最新动态":  {
+                                    "description":  "自定义库主页中的“最新动态”区域显示方式",
+                                    "default":  "紧凑",
+                                    "tab":  "库",
+                                    "section":  "主页",
+                                    "values":  {
+                                                   "显示":  {
+
+                                                          },
+                                                   "紧凑":  {
+                                                              "TargetCss":  {
+                                                                                "affects":  [
+                                                                                                "^Steam$"
+                                                                                            ],
+                                                                                "src":  "options/library/home/whatsNew/compact.css"
+                                                                            }
+                                                          },
+                                                   "隐藏":  {
+                                                              "TargetCss":  {
+                                                                                "affects":  [
+                                                                                                "^Steam$"
+                                                                                            ],
+                                                                                "src":  "options/library/home/whatsNew/hide.css"
+                                                                            }
+                                                          }
+                                               }
+                                },
+                       "隐藏“添加书架”按钮":  {
+                                          "description":  "隐藏库主页中的“添加书架”按钮",
+                                          "default":  "no",
+                                          "tab":  "库",
+                                          "section":  "主页",
+                                          "values":  {
+                                                         "no":  {
+
+                                                                },
+                                                         "yes":  {
+                                                                     "TargetCss":  {
+                                                                                       "affects":  [
+                                                                                                       "^Steam$"
+                                                                                                   ],
+                                                                                       "src":  "options/library/home/addShelf.css"
+                                                                                   }
+                                                                 }
+                                                     }
+                                      },
+                       "隐藏封面光泽效果":  {
+                                        "description":  "关闭游戏封面上的高光反光效果",
+                                        "default":  "no",
+                                        "tab":  "库",
+                                        "section":  "主页",
+                                        "values":  {
+                                                       "no":  {
+
+                                                              },
+                                                       "yes":  {
+                                                                   "TargetCss":  {
+                                                                                     "affects":  [
+                                                                                                     "^Steam$"
+                                                                                                 ],
+                                                                                     "src":  "options/library/home/shinyEffect.css"
+                                                                                 }
+                                                               }
+                                                   }
+                                    },
+                       "未安装游戏封面亮度":  {
+                                         "description":  "调暗未安装游戏的封面卡片。20% 表示最暗，100% 表示不变暗。\n[i]默认：60%[/i]",
+                                         "default":  60,
+                                         "tab":  "库",
+                                         "section":  "主页",
+                                         "slider":  {
+                                                        "cssVariable":  "--st-darken-not-installed",
+                                                        "min":  20,
+                                                        "max":  100,
+                                                        "step":  10,
+                                                        "unit":  "%"
+                                                    }
+                                     },
+                       "已安装游戏封面亮度":  {
+                                         "description":  "调暗已安装游戏的封面卡片。20% 表示最暗，100% 表示不变暗。\n[i]默认：100%[/i]",
+                                         "default":  100,
+                                         "tab":  "库",
+                                         "section":  "主页",
+                                         "slider":  {
+                                                        "cssVariable":  "--st-darken-installed",
+                                                        "min":  20,
+                                                        "max":  100,
+                                                        "step":  10,
+                                                        "unit":  "%"
+                                                    }
+                                     },
+                       "游戏详情页横幅亮度":  {
+                                         "description":  "调暗已安装游戏详情页的顶部横幅。20% 表示最暗，100% 表示不变暗。\n[i]默认：100%[/i]",
+                                         "default":  100,
+                                         "tab":  "库",
+                                         "section":  "游戏详情页",
+                                         "slider":  {
+                                                        "cssVariable":  "--st-darken-banner",
+                                                        "min":  20,
+                                                        "max":  100,
+                                                        "step":  10,
+                                                        "unit":  "%"
+                                                    }
+                                     },
+                       "横幅对齐位置":  {
+                                      "description":  "更改游戏详情页横幅的对齐位置（对所有横幅生效）",
+                                      "default":  "居中（默认）",
+                                      "tab":  "库",
+                                      "section":  "游戏详情页",
+                                      "values":  {
+                                                     "居左":  {
+                                                                "TargetCss":  {
+                                                                                  "affects":  [
+                                                                                                  "^Steam$"
+                                                                                              ],
+                                                                                  "src":  "options/library/gamepage/bannerPosition/left.css"
+                                                                              }
+                                                            },
+                                                     "居中（默认）":  {
+
+                                                                },
+                                                     "居右":  {
+                                                                "TargetCss":  {
+                                                                                  "affects":  [
+                                                                                                  "^Steam$"
+                                                                                              ],
+                                                                                  "src":  "options/library/gamepage/bannerPosition/right.css"
+                                                                              }
+                                                            }
+                                                 }
+                                  },
+                       "增大顶部横幅":  {
+                                      "description":  "在游戏详情页中显示更大的顶部横幅",
+                                      "default":  "no",
+                                      "tab":  "库",
+                                      "section":  "游戏详情页",
+                                      "values":  {
+                                                     "no":  {
+
+                                                            },
+                                                     "yes":  {
+                                                                 "TargetCss":  {
+                                                                                   "affects":  [
+                                                                                                   "^Steam$"
+                                                                                               ],
+                                                                                   "src":  "options/library/gamepage/biggerBanner.css"
+                                                                               }
+                                                             }
+                                                 }
+                                  },
+                       "动态横幅高度":  {
+                                      "description":  "根据窗口尺寸自适应缩放横幅高度，以保留完整的横幅宽高比",
+                                      "default":  "no",
+                                      "tab":  "库",
+                                      "section":  "游戏详情页",
+                                      "values":  {
+                                                     "no":  {
+
+                                                            },
+                                                     "yes":  {
+                                                                 "TargetCss":  {
+                                                                                   "affects":  [
+                                                                                                   "^Steam$"
+                                                                                               ],
+                                                                                   "src":  "options/library/gamepage/dynamicBannerHeight.css"
+                                                                               }
+                                                             }
+                                                 }
+                                  },
+                       "仅悬停时显示横幅信息":  {
+                                          "description":  "仅在鼠标悬停时显示横幅上的信息（如收藏标签、HLTB 插件信息等）",
+                                          "default":  "no",
+                                          "tab":  "库",
+                                          "section":  "游戏详情页",
+                                          "values":  {
+                                                         "no":  {
+
+                                                                },
+                                                         "yes":  {
+                                                                     "TargetCss":  {
+                                                                                       "affects":  [
+                                                                                                       "^Steam$"
+                                                                                                   ],
+                                                                                       "src":  "options/library/gamepage/showBannerInfosOnHover.css"
+                                                                                   }
+                                                                 }
+                                                     }
+                                      },
+                       "将操作栏嵌入横幅":  {
+                                        "description":  "将开始游戏操作栏显示在顶部横幅内",
+                                        "default":  "no",
+                                        "tab":  "库",
+                                        "section":  "游戏详情页",
+                                        "values":  {
+                                                       "no":  {
+
+                                                              },
+                                                       "yes":  {
+                                                                   "TargetCss":  {
+                                                                                     "affects":  [
+                                                                                                     "^Steam$"
+                                                                                                 ],
+                                                                                     "src":  "options/library/gamepage/playbarInBanner.css"
+                                                                                 }
+                                                               }
+                                                   }
+                                    },
+                       "开始按钮仅显示图标":  {
+                                         "description":  "开始/安装按钮中仅显示图标，不显示文字",
+                                         "default":  "no",
+                                         "tab":  "库",
+                                         "section":  "游戏详情页",
+                                         "values":  {
+                                                        "no":  {
+
+                                                               },
+                                                        "yes":  {
+                                                                    "TargetCss":  {
+                                                                                      "affects":  [
+                                                                                                      "^Steam$"
+                                                                                                  ],
+                                                                                      "src":  "options/library/gamepage/playbarOnlyIconPlayButton.css"
+                                                                                  }
+                                                                }
+                                                    }
+                                     },
+                       "开始按钮内容居中":  {
+                                        "description":  "将开始/安装按钮中的文字和图标居中对齐",
+                                        "default":  "no",
+                                        "tab":  "库",
+                                        "section":  "游戏详情页",
+                                        "values":  {
+                                                       "no":  {
+
+                                                              },
+                                                       "yes":  {
+                                                                   "TargetCss":  {
+                                                                                     "affects":  [
+                                                                                                     "^Steam$"
+                                                                                                 ],
+                                                                                     "src":  "options/library/gamepage/playbarCenterPlayButton.css"
+                                                                                 }
+                                                               }
+                                                   }
+                                    },
+                       "隐藏操作栏信息图标":  {
+                                         "description":  "隐藏操作栏中游戏时长等信息旁边的图标",
+                                         "default":  "yes",
+                                         "tab":  "库",
+                                         "section":  "游戏详情页",
+                                         "values":  {
+                                                        "no":  {
+
+                                                               },
+                                                        "yes":  {
+                                                                    "TargetCss":  {
+                                                                                      "affects":  [
+                                                                                                      "^Steam$"
+                                                                                                  ],
+                                                                                      "src":  "options/library/gamepage/hideIconsInPlayPanel.css"
+                                                                                  }
+                                                                }
+                                                    }
+                                     },
+                       "始终显示游戏信息":  {
+                                        "description":  "在游戏详情页中始终展开显示游戏信息",
+                                        "default":  "no",
+                                        "tab":  "库",
+                                        "section":  "游戏详情页",
+                                        "values":  {
+                                                       "no":  {
+
+                                                              },
+                                                       "yes":  {
+                                                                   "TargetCss":  {
+                                                                                     "affects":  [
+                                                                                                     "^Steam$"
+                                                                                                 ],
+                                                                                     "src":  "options/library/gamepage/alwaysShowGameInfo.css"
+                                                                                 }
+                                                               }
+                                                   }
+                                    },
+                       "隐藏游戏信息框封面图":  {
+                                          "description":  "隐藏游戏信息框中的封面艺术图",
+                                          "default":  "no",
+                                          "tab":  "库",
+                                          "section":  "游戏详情页",
+                                          "values":  {
+                                                         "no":  {
+
+                                                                },
+                                                         "yes":  {
+                                                                     "TargetCss":  {
+                                                                                       "affects":  [
+                                                                                                       "^Steam$"
+                                                                                                   ],
+                                                                                       "src":  "options/library/gamepage/gameInfoArtwork.css"
+                                                                                   }
+                                                                 }
+                                                     }
+                                      },
+                       "链接栏按钮全宽显示":  {
+                                         "description":  "将链接面板中的按钮（商店页面、DLC、社区中心等）设为全宽显示",
+                                         "default":  "no",
+                                         "tab":  "库",
+                                         "section":  "游戏详情页",
+                                         "values":  {
+                                                        "no":  {
+
+                                                               },
+                                                        "yes":  {
+                                                                    "TargetCss":  {
+                                                                                      "affects":  [
+                                                                                                      "^Steam$"
+                                                                                                  ],
+                                                                                      "src":  "options/library/gamepage/linksButtonFullWidth.css"
+                                                                                  }
+                                                                }
+                                                    }
+                                     },
+                       "游戏详情页侧栏居左":  {
+                                         "description":  "将游戏详情页中的信息侧栏从右侧移至左侧",
+                                         "default":  "no",
+                                         "tab":  "库",
+                                         "section":  "游戏详情页",
+                                         "values":  {
+                                                        "no":  {
+
+                                                               },
+                                                        "yes":  {
+                                                                    "TargetCss":  {
+                                                                                      "affects":  [
+                                                                                                      "^Steam$"
+                                                                                                  ],
+                                                                                      "src":  "options/library/gamepage/sidebarLeft.css"
+                                                                                  }
+                                                                }
+                                                    }
+                                     },
+                       "收藏好友状态背景色":  {
+                                         "description":  "开启“紧凑型收藏好友区域”时，好友卡片会显示在线/离线/游戏中的状态背景色",
+                                         "default":  "yes",
+                                         "tab":  "好友与聊天",
+                                         "section":  "好友列表",
+                                         "values":  {
+                                                        "no":  {
+
+                                                               },
+                                                        "yes":  {
+                                                                    "TargetCss":  {
+                                                                                      "affects":  [
+                                                                                                      ".friendsui-container"
+                                                                                                  ],
+                                                                                      "src":  "options/friendsAndChat/list/compactFavFriendsStatusBackground.css"
+                                                                                  }
+                                                                }
+                                                    }
+                                     },
+                       "隐藏群组聊天":  {
+                                      "description":  "隐藏好友列表中的群组聊天区域",
+                                      "default":  "no",
+                                      "tab":  "好友与聊天",
+                                      "section":  "好友列表",
+                                      "values":  {
+                                                     "no":  {
+
+                                                            },
+                                                     "yes":  {
+                                                                 "TargetCss":  {
+                                                                                   "affects":  [
+                                                                                                   ".friendsui-container"
+                                                                                               ],
+                                                                                   "src":  "options/friendsAndChat/list/hideGroupChats.css"
+                                                                               }
+                                                             }
+                                                 }
+                                  },
+                       "VAC 封禁记录可见性":  {
+                                           "description":  "隐藏自己个人资料或所有个人资料页面上的 VAC 封禁记录",
+                                           "default":  "显示",
+                                           "tab":  "社区",
+                                           "section":  "个人资料",
+                                           "values":  {
+                                                          "显示":  {
+
+                                                                 },
+                                                          "仅隐藏自己的":  {
+                                                                         "TargetCss":  {
+                                                                                           "affects":  [
+                                                                                                           "https://steamcommunity\\.com(/.*)?"
+                                                                                                       ],
+                                                                                           "src":  "options/community/vacBan/me.css"
+                                                                                       }
+                                                                     },
+                                                          "隐藏所有人的":  {
+                                                                         "TargetCss":  {
+                                                                                           "affects":  [
+                                                                                                           "https://steamcommunity\\.com(/.*)?"
+                                                                                                       ],
+                                                                                           "src":  "options/community/vacBan/all.css"
+                                                                                       }
+                                                                     }
+                                                      }
+                                       },
+                       "隐藏个人资料页眉":  {
+                                        "description":  "隐藏社区个人资料相关页面的顶部页眉",
+                                        "default":  "no",
+                                        "tab":  "社区",
+                                        "section":  "其他",
+                                        "values":  {
+                                                       "no":  {
+
+                                                              },
+                                                       "yes":  {
+                                                                   "TargetCss":  {
+                                                                                     "affects":  [
+                                                                                                     "https://steamcommunity\\.com(/.*)?"
+                                                                                                 ],
+                                                                                     "src":  "options/community/profilePagesHeader.css"
+                                                                                 }
+                                                               }
+                                                   }
+                                    }
+                   },
+    "RootColors":  "./src/css/root.css",
+    "Steam-WebKit":  "./src/css/webkit.css",
+    "Patches":  [
+                    {
+                        "MatchRegexString":  ".*",
+                        "TargetCss":  "src/css/regular.css",
+                        "TargetJs":  "src/js/regular.js"
+                    },
+                    {
+                        "MatchRegexString":  ".*",
+                        "TargetCss":  "src/icons/fluent/fluent.css"
+                    },
+                    {
+                        "MatchRegexString":  ".*",
+                        "TargetJs":  "src/js/utils.js"
+                    },
+                    {
+                        "MatchRegexString":  "^Steam$",
+                        "TargetCss":  "src/css/libraryroot.custom.css",
+                        "TargetJs":  "src/js/libraryroot.custom.js"
+                    },
+                    {
+                        "MatchRegexString":  "https://.*\\.steampowered\\.com(/.*)?",
+                        "TargetJs":  "src/js/webkit.js"
+                    },
+                    {
+                        "MatchRegexString":  "https://steamcommunity\\.com(/.*)?",
+                        "TargetCss":  "src/css/custom/custom.css",
+                        "TargetJs":  "src/js/webkit.js"
+                    },
+                    {
+                        "MatchRegexString":  ".ModalDialogPopup",
+                        "TargetCss":  "src/css/libraryroot.custom.css",
+                        "TargetJs":  "src/css/libraryroot.custom.js"
+                    },
+                    {
+                        "MatchRegexString":  ".friendsui-container",
+                        "TargetCss":  "src/css/friends.custom.css",
+                        "TargetJs":  "src/css/friends.custom.js"
+                    },
+                    {
+                        "MatchRegexString":  "Supernav$",
+                        "TargetCss":  "src/css/menu.custom.css",
+                        "TargetJs":  "src/js/menu.custom.js"
+                    },
+                    {
+                        "MatchRegexString":  "Menu$",
+                        "TargetCss":  "src/css/menu.custom.css",
+                        "TargetJs":  "src/js/menu.custom.js"
+                    },
+                    {
+                        "MatchRegexString":  "^Steam$",
+                        "TargetCss":  "src/css/menu.custom.css",
+                        "TargetJs":  "src/js/menu.custom.js"
+                    },
+                    {
+                        "MatchRegexString":  "^notificationtoasts_",
+                        "TargetCss":  "src/css/notifications.custom.css",
+                        "TargetJs":  "src/css/notifications.custom.js"
+                    },
+                    {
+                        "MatchRegexString":  ".Rp8QOGJ2DypeDniMnRBhr",
+                        "TargetCss":  "src/css/startupLogin.custom.css"
+                    },
+                    {
+                        "MatchRegexString":  "[href=\"/css/gamerecording.css\"]",
+                        "TargetCss":  "src/css/steam/screenshotManager.css"
+                    }
+                ]
 }
