@@ -322,3 +322,406 @@
 .gQWgnAxVrOM- .a3nhjc9lykk- .bWcsWKN3D84-  {
     background-color: unset;
 }
+
+
+
+
+/*
+& SSR Wishlist (Current Steam Store Template)
+*/
+.awGgT3ZKumU- {
+    max-width: var(--st-store-max-width);
+    margin: 16px auto 0;
+}
+
+
+/*
+! Header
+*/
+.awGgT3ZKumU- .KFyvA5BJClc- {
+    margin: 0;
+    padding: 12px;
+    border-radius: var(--st-border-radius) var(--st-border-radius) 0 0;
+    background-color: rgb(var(--st-color-2));
+}
+
+.awGgT3ZKumU- .KFyvA5BJClc- .n5zwruAY98Q- {
+    gap: 12px;
+}
+
+/** Avatar */
+.awGgT3ZKumU- .ZWQjvnaQOxI- {
+    width: 54px;
+    height: 54px;
+}
+
+.awGgT3ZKumU- .ZWQjvnaQOxI- img {
+    border-radius: 100%;
+    background: none !important;
+}
+
+/** Title */
+.awGgT3ZKumU- .KFyvA5BJClc- h2 {
+    margin: 0;
+    padding: 0;
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 0;
+}
+
+/** Promo Banner */
+.awGgT3ZKumU- .z4nYR-MCfbI- {
+    border-radius: var(--st-border-radius);
+    background: unset;
+    background-color: rgb(var(--st-blue), .25);
+}
+.awGgT3ZKumU- .z4nYR-MCfbI-:hover {
+    background-color: rgb(var(--st-blue), .4);
+    box-shadow: 0 6px 24px -8px rgb(var(--st-blue), .4);
+}
+
+
+/*
+! Controls
+*/
+.awGgT3ZKumU- .DFhzzTUhoEs- {
+    gap: 12px;
+    margin: 0 0 16px;
+    padding: 0 12px 12px;
+    border-radius: 0 0 var(--st-border-radius) var(--st-border-radius);
+    background-color: rgb(var(--st-color-2));
+}
+
+.awGgT3ZKumU-:has(.cDJOlrqyRq8-) .DFhzzTUhoEs- {
+    margin: 0;
+    padding: 0 12px 6px;
+    border-radius: 0;
+}
+
+/** Search */
+.awGgT3ZKumU- .DFhzzTUhoEs- .QoJP0e0vzFA- {
+    box-sizing: border-box;
+    height: 38px;
+    margin: 0;
+    padding: 0 12px;
+    outline: none;
+    border: none;
+    border-radius: var(--st-border-radius);
+    background-color: rgb(var(--st-color-1));
+    box-shadow: none;
+}
+
+/** Dropdowns */
+.awGgT3ZKumU- .DFhzzTUhoEs- .smdxg72XyCE- {
+    gap: 6px;
+}
+
+.awGgT3ZKumU- .DFhzzTUhoEs- .PzuczM6OUSY- {
+    margin: 0;
+    padding: 8px 12px;
+    color: #fff;
+    border-radius: var(--st-border-radius);
+    background-color: rgb(var(--st-color-1));
+}
+.awGgT3ZKumU- .DFhzzTUhoEs- .PzuczM6OUSY-:hover {
+    background-color: rgb(var(--st-color-3));
+}
+
+.awGgT3ZKumU- .DFhzzTUhoEs- .PzuczM6OUSY- .ne-yAo3NTUE- {
+    color: rgb(var(--st-accent-1));
+}
+
+/** Dropdown Menu */
+._8SeGvT1Jess- {
+    padding: 6px;
+    border: 2px solid rgb(var(--st-color-5));
+    border-radius: var(--st-border-radius);
+    background-color: rgb(var(--st-color-2));
+    box-shadow: 0px 0px 16px 0px rgba(0, 0, 0, .75);
+}
+
+._8SeGvT1Jess- button {
+    border-radius: var(--st-border-radius);
+    color: #dcdedf;
+}
+._8SeGvT1Jess- button:hover,
+._8SeGvT1Jess- button.pGjJvIOjeeU- {
+    color: #fff;
+    background-color: rgb(var(--st-color-3));
+}
+
+/** Options Filter Drawer */
+.IShbIXSFzbI- {
+    margin: 6px auto 0;
+    padding: 16px;
+    border: 2px solid rgb(var(--st-color-5));
+    border-radius: var(--st-border-radius);
+    box-shadow: 0px 0px 16px 0px rgba(0, 0, 0, .75);
+    background-color: rgb(var(--st-color-2));
+}
+
+.IShbIXSFzbI- form {
+    grid-gap: 8px;
+}
+
+.IShbIXSFzbI- h3 {
+    color: rgb(var(--st-accent-1));
+}
+
+/** Active Filter Tags */
+.awGgT3ZKumU- :is(div, span):has(> .cDJOlrqyRq8-) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 0 0 16px;
+    padding: 0 12px 12px;
+    border-radius: 0 0 var(--st-border-radius) var(--st-border-radius);
+    background-color: rgb(var(--st-color-2));
+}
+
+.awGgT3ZKumU- .cDJOlrqyRq8- {
+    margin: 0;
+    padding: 5px 10px;
+    border-radius: var(--st-border-radius);
+    background-color: rgb(var(--st-color-3));
+}
+
+.awGgT3ZKumU- .cDJOlrqyRq8-.n5jTCXrzS8A- {
+    padding: 5px 28px 5px 10px;
+}
+
+.awGgT3ZKumU- .cDJOlrqyRq8-.n5jTCXrzS8A-::after {
+    top: 50%;
+    inset-inline-end: 6px;
+    transform: translateY(-50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 16px;
+    height: 16px;
+    font-size: 10px;
+    color: #dcdedf;
+    background-color: rgb(var(--st-color-5));
+}
+
+
+/*
+! Cards
+*/
+.awGgT3ZKumU- .PE-3oq-yIvg- {
+    border: none;
+    border-radius: var(--st-border-radius);
+    background: unset !important;
+    background-color: rgb(var(--st-color-2)) !important;
+    box-shadow: none;
+}
+
+.awGgT3ZKumU- .PE-3oq-yIvg-._59yvzd7T13A- {
+    background-color: rgb(var(--st-color-3)) !important;
+    opacity: .75;
+}
+
+.awGgT3ZKumU- .PE-3oq-yIvg-.I81GCdWS-oQ- {
+    outline: 2px solid rgb(var(--st-accent-1));
+    box-shadow: 0px 4px 16px 0px rgba(0, 0, 0, .6);
+}
+
+
+/** Rank / Drag Handle */
+.awGgT3ZKumU- .E0AZ1CRvqNk- {
+    border-inline-end: 2px solid rgb(var(--st-color-1));
+}
+
+.awGgT3ZKumU- .E0AZ1CRvqNk- .A-pGqULyrJo- img {
+    display: none;
+}
+
+/*^ Custom Icon */
+.awGgT3ZKumU- .E0AZ1CRvqNk- .A-pGqULyrJo-::after {
+    content: "\ec44";
+    font-size: 22px;
+    color: #8e8e8e;
+    font-family: FluentSystemIcons-Filled !important;
+    font-style: normal;
+    font-weight: normal !important;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    -webkit-font-smoothing: antialiased;
+}
+.awGgT3ZKumU- .E0AZ1CRvqNk-:hover .A-pGqULyrJo-::after {
+    color: #fff;
+}
+
+.awGgT3ZKumU- .E0AZ1CRvqNk-:hover .Ndh5LdeIG9s- > input,
+.awGgT3ZKumU- .E0AZ1CRvqNk- .Ndh5LdeIG9s- > input:focus {
+    outline: 2px solid rgb(var(--st-color-5));
+    border-radius: calc(var(--st-border-radius) / 2);
+    color: #fff;
+    background-color: rgb(var(--st-color-1));
+    box-shadow: none;
+}
+
+
+/** Capsule Image */
+.awGgT3ZKumU- .PE-3oq-yIvg- .nyQD3NZQjZU- {
+    overflow: hidden;
+    border-radius: var(--st-border-radius);
+}
+
+.awGgT3ZKumU- .PE-3oq-yIvg- .nyQD3NZQjZU- img {
+    border-radius: var(--st-border-radius);
+}
+
+
+/** Game Title */
+.awGgT3ZKumU- .PE-3oq-yIvg- .I8vuMMV-osE- {
+    font-weight: 600;
+}
+
+
+/** Tags */
+.awGgT3ZKumU- .U3ndjc3qoW8- {
+    padding: 4px 8px;
+    font-weight: 500;
+    border-radius: calc(var(--st-border-radius) / 2);
+    color: #9dacbc;
+    background-color: rgb(var(--st-blue), .1);
+}
+.awGgT3ZKumU- .U3ndjc3qoW8-:hover {
+    color: #fff;
+    background-color: rgb(var(--st-blue), .3);
+}
+.awGgT3ZKumU- .U3ndjc3qoW8-.-bFWpSZUw-0- {
+    color: #fff;
+    background-color: rgb(var(--st-blue));
+}
+.awGgT3ZKumU- .U3ndjc3qoW8-.-bFWpSZUw-0-:hover {
+    background-color: rgb(var(--st-blue-hover));
+}
+
+
+/** Reviews */
+.awGgT3ZKumU- ._0uIJq8Pia8Q-.ojEsJSejN5U- {
+    font-weight: 600;
+    color: rgb(var(--st-green));
+}
+.awGgT3ZKumU- ._0uIJq8Pia8Q-.ffvyer-fyXc- {
+    font-weight: 600;
+    color: rgb(var(--st-yellow));
+}
+.awGgT3ZKumU- ._0uIJq8Pia8Q-.hbW8A859huY- {
+    font-weight: 600;
+    color: rgb(var(--st-red));
+}
+
+
+/** Badges (In Library / On Wishlist) */
+.awGgT3ZKumU- .u-paMv-Fe0U- .O7UR3Sc3EmM-,
+.awGgT3ZKumU- .u-paMv-Fe0U- .kkZ9PsIE60o- {
+    border-radius: calc(var(--st-border-radius) / 2);
+    font-weight: 600;
+    color: #fff;
+}
+.awGgT3ZKumU- .u-paMv-Fe0U- .O7UR3Sc3EmM- {
+    background-color: rgb(var(--st-blue));
+}
+.awGgT3ZKumU- .u-paMv-Fe0U- .kkZ9PsIE60o- {
+    background-color: rgb(var(--st-green));
+}
+.awGgT3ZKumU- .u-paMv-Fe0U- .kkZ9PsIE60o-.cJcSgG1IDNY-:hover {
+    color: #fff;
+    background-color: rgb(var(--st-green-hover));
+}
+
+
+/** Remove Button */
+.awGgT3ZKumU- ._7RIfZsoAbnY- {
+    gap: 6px;
+}
+
+.awGgT3ZKumU- ._7RIfZsoAbnY- button.p0Gsr94HawQ- {
+    align-items: center;
+    gap: 4px;
+    padding: 4px 8px;
+    border-radius: var(--st-border-radius);
+    color: rgb(var(--st-red));
+    background-color: rgb(var(--st-red), .2);
+    transition: background-color .15s ease, color .15s ease;
+}
+.awGgT3ZKumU- ._7RIfZsoAbnY- button.p0Gsr94HawQ-:hover {
+    color: #fff;
+    background-color: rgb(var(--st-red), .4);
+}
+
+.awGgT3ZKumU- ._7RIfZsoAbnY- button.p0Gsr94HawQ- svg {
+    display: none;
+}
+
+/*^ Custom Icon */
+.awGgT3ZKumU- ._7RIfZsoAbnY- button.p0Gsr94HawQ-::before {
+    content: "\f36a";
+    display: block;
+    font-size: 14px;
+    color: rgb(var(--st-red));
+    font-family: FluentSystemIcons-Filled !important;
+    font-style: normal;
+    font-weight: normal !important;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    -webkit-font-smoothing: antialiased;
+}
+.awGgT3ZKumU- ._7RIfZsoAbnY- button.p0Gsr94HawQ-:hover::before {
+    color: #fff;
+}
+
+
+/** Purchase Area & View Details */
+.awGgT3ZKumU- ._5obTMJByPr0- {
+    gap: 6px;
+}
+
+.awGgT3ZKumU- .VZx5flX71DI- a {
+    padding: 0 12px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: var(--st-border-radius);
+    color: rgb(var(--st-blue));
+    background: unset;
+    background-color: rgb(var(--st-blue), .2);
+}
+.awGgT3ZKumU- .VZx5flX71DI- a:hover {
+    color: #fff;
+    background: unset;
+    background-color: rgb(var(--st-blue));
+}
+
+
+/** 30-day Price History */
+.awGgT3ZKumU- .sNExYpOoTBo- {
+    padding: 4px 8px;
+    border-radius: var(--st-border-radius);
+    background-color: rgb(var(--st-color-1));
+}
+.awGgT3ZKumU- .sNExYpOoTBo- .aiiAQfGUCCo- {
+    color: rgb(var(--st-green));
+}
+
+
+/** Dialog Inputs & Secondary Remove Button */
+.awGgT3ZKumU- ._7QIKO2z7kiQ- {
+    border: none;
+    border-radius: var(--st-border-radius);
+    background-color: rgb(var(--st-color-1));
+}
+.awGgT3ZKumU- ._7AZI-0r5FAs- > span {
+    border-radius: var(--st-border-radius);
+    background: unset;
+    background-color: rgb(var(--st-color-3));
+    box-shadow: none;
+}
+.awGgT3ZKumU- ._7AZI-0r5FAs-:hover > span {
+    background-color: rgb(var(--st-red));
+    box-shadow: none;
+}

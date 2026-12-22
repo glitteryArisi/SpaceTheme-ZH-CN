@@ -9,7 +9,13 @@ button span,
 [class^="btn_"],
 [class^="btn_"] span,
 [role=button],
-.D8IENuW8Q7w- {
+.D8IENuW8Q7w-,
+.LrqeL6o22aQ-,
+.LrqeL6o22aQ- > span,
+.oS2hPC3gY6k-,
+.oS2hPC3gY6k- > span,
+.at-NoHOQJvQ-,
+.at-NoHOQJvQ- > span {
     border-radius: var(--st-border-radius) !important;
 }
 
@@ -22,7 +28,10 @@ body button.DialogButton {
 
 .btn_medium > span,
 input.btn_medium,
-.D8IENuW8Q7w- {
+.D8IENuW8Q7w-,
+.LrqeL6o22aQ- > span,
+.oS2hPC3gY6k- > span,
+.at-NoHOQJvQ- > span {
     padding: 0 12px !important;
     font-size: 14px !important;
     font-weight: 600 !important;
@@ -33,7 +42,8 @@ input.btn_medium,
 
 .btn_green_steamui,
 [class^="btn_green_"],
-._5b8C30zCFXs- {
+._5b8C30zCFXs-,
+.LrqeL6o22aQ- {
     padding: 0 !important;
     color: #fff !important;
     text-shadow: unset !important;
@@ -43,19 +53,22 @@ input.btn_medium,
 }
 .btn_green_steamui:hover,
 [class^="btn_green_"]:hover,
-._5b8C30zCFXs-:hover {
+._5b8C30zCFXs-:hover,
+.LrqeL6o22aQ-:hover {
     background: unset !important;
     background-color: rgb(var(--st-green-hover)) !important;
 }
 .btn_green_steamui span,
 [class^="btn_green_"] span,
-._5b8C30zCFXs- span {
+._5b8C30zCFXs- span,
+.LrqeL6o22aQ- span {
     background: unset !important;
     background-color: unset !important;
 }
 
 
-.btn_blue_steamui {
+.btn_blue_steamui,
+.oS2hPC3gY6k- {
     padding: 0 !important;
     color: #fff !important;
     text-shadow: unset !important;
@@ -63,13 +76,41 @@ input.btn_medium,
     background: unset !important;
     background-color: rgb(var(--st-blue)) !important;
 }
-.btn_blue_steamui:hover {
+.btn_blue_steamui:hover,
+.oS2hPC3gY6k-:hover {
     background: unset !important;
     background-color: rgb(var(--st-blue-hover)) !important;
 }
-.btn_blue_steamui span {
+.btn_blue_steamui span,
+.oS2hPC3gY6k- span {
     background: unset !important;
     background-color: unset !important;
+}
+
+
+.at-NoHOQJvQ- {
+    padding: 0 !important;
+    color: #fff !important;
+    text-shadow: unset !important;
+    border-radius: var(--st-border-radius) !important;
+    background: unset !important;
+    background-color: rgb(var(--st-color-4)) !important;
+}
+.at-NoHOQJvQ-:hover {
+    background: unset !important;
+    background-color: rgb(var(--st-color-3)) !important;
+}
+.at-NoHOQJvQ- span {
+    background: unset !important;
+    background-color: unset !important;
+}
+
+.LrqeL6o22aQ-:disabled,
+.oS2hPC3gY6k-:disabled,
+.at-NoHOQJvQ-:disabled {
+    opacity: .5 !important;
+    color: #8b929a !important;
+    background-color: rgb(var(--st-color-4)) !important;
 }
 
 

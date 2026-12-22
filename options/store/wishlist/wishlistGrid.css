@@ -41,3 +41,41 @@
     height: -webkit-fill-available;
     border-radius: var(--st-border-radius);
 }
+
+
+/* SSR Wishlist Grid Support */
+.awGgT3ZKumU- .PLkUpk974nY- {
+    --item-height: auto;
+    --item-gap: 0px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.awGgT3ZKumU- .S2Q8eqrNOA4- {
+    min-height: unset;
+}
+
+.awGgT3ZKumU- .PE-3oq-yIvg- {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    height: 100%;
+    padding: 12px;
+}
+
+.awGgT3ZKumU- .PE-3oq-yIvg- ._0UzrbG3z3ug- {
+    display: none;
+}
+
+.awGgT3ZKumU- .PE-3oq-yIvg- ._7RIfZsoAbnY- {
+    margin-inline-start: 0;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.awGgT3ZKumU- .PE-3oq-yIvg- ._5obTMJByPr0- {
+    margin-top: auto;
+    width: 100%;
+    align-items: flex-end;
+}

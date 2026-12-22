@@ -18,3 +18,27 @@ body._2aYDMWWN9bAVaHmPfFHXWA .page_content_ctn ._2-hIBICcMkAAkFzWEvp5uM {
 body._2aYDMWWN9bAVaHmPfFHXWA .page_content_ctn ._1A7NagdRz58_o8HPHMa3eE {
     max-width: 940px;
 }
+
+
+/* SSR Steam Charts */
+.HPdhJYIogn4- {
+    max-width: var(--st-store-max-width);
+    margin: 16px auto 0;
+    gap: 16px;
+}
+
+.HPdhJYIogn4- ._4CRyclgeHl4- {
+    position: unset;
+    pointer-events: auto;
+}
+
+.HPdhJYIogn4- .YcSm7m2NnqU- {
+    padding-inline: 0 !important;
+}
+
+.HPdhJYIogn4- .-IN79XL9SlI-,
+.HPdhJYIogn4- .WmPj-p5wegE- {
+    border-radius: var(--st-border-radius);
+    background: unset;
+    background-color: rgb(var(--st-color-2));
+}

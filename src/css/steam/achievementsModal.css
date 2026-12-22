@@ -109,7 +109,7 @@
     background-color: rgb(var(--st-color-1));
 }
 
-._1UXC2lGcmNTGepRJTwtuH0 {
+:is(._1UXC2lGcmNTGepRJTwtuH0, ._1seMALgYQKA-) {
     gap: 12px;
     padding: 0;
     background-color: transparent;

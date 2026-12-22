@@ -2,7 +2,7 @@
     --st-option-sidebarOnRight: on;
 }
 
-._1rDh5rXSFZJOqCa4UpnI4z ._3xRRJfD2xy95i9NhJxLTp0 {
+._1rDh5rXSFZJOqCa4UpnI4z :is(._3xRRJfD2xy95i9NhJxLTp0, .vkanknXlxnc-) {
     flex-direction: row-reverse;
 }
 

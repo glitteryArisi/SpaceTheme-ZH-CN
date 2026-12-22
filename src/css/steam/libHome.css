@@ -13,6 +13,7 @@
     border-top: none;
 }
 ._2gSXCB6PbOlMxslr8hm6dm,
+.J9iRIXU-3xs-,
 .u1xD3KJEgksF_J_5TLZzO,
 ._2sNr7PFYcJZWNkEMCDVVPR {
     background-color: rgb(var(--st-color-1));
@@ -246,7 +247,7 @@
     background-image: none;
 }
 
-._2Z9gJ6Pd7eZn-kfODcXJuR {
+:is(._2Z9gJ6Pd7eZn-kfODcXJuR, .iTYn2I9yKrw-) {
     display: flex;
     flex-direction: column;
     gap: 16px;

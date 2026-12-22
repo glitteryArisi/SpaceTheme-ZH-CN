@@ -227,3 +227,56 @@
 /*
 & Cards
 */
+
+
+/*
+& Points Shop (Current Vite Classes)
+*/
+#points_shop_root .GRnRr6m2Ebs- {
+    background: transparent !important;
+}
+
+#points_shop_root .tzrApHrBQDw-,
+#points_shop_root .uLWIA8kG0mY- {
+    display: none;
+}
+
+#points_shop_root .Fif6UQy3x0E- {
+    gap: 16px;
+    max-width: var(--st-store-max-width);
+    margin: 16px auto 0;
+}
+
+/** Sidebar */
+#points_shop_root .d7He2hxHNDQ- {
+    padding: 12px;
+    border-radius: var(--st-border-radius);
+    background-color: rgb(var(--st-color-2));
+    height: fit-content;
+}
+
+#points_shop_root .d7He2hxHNDQ- .J1G3dVDPaJY- {
+    padding: 8px 8px 12px;
+}
+
+#points_shop_root .d7He2hxHNDQ- .e7-u3yNTyt0- {
+    font-weight: 800;
+    color: rgb(var(--st-blue));
+}
+
+#points_shop_root .d7He2hxHNDQ- .iC89KZRmD3g- {
+    padding: 12px 8px 4px;
+    color: #8e8e8e;
+}
+
+#points_shop_root .d7He2hxHNDQ- .FiYqYZBSUy8- {
+    margin: 2px 0;
+    padding: 6px 10px;
+    border-radius: var(--st-border-radius);
+    color: #9c9c9c;
+}
+#points_shop_root .d7He2hxHNDQ- .FiYqYZBSUy8-:hover,
+#points_shop_root .d7He2hxHNDQ- .FiYqYZBSUy8-.sas-eCiyqL4- {
+    color: #fff;
+    background-color: rgb(var(--st-color-3));
+}
