@@ -3,7 +3,7 @@ body.DesktopUI {
     background: unset !important;
 }
 
-body.DesktopUI .PP7LM0Ow1K5qkR8WElLpt {
+body.DesktopUI .JFSzUCtMXFw- {
     min-width: unset !important;
     max-height: 90%;
     padding: 6px !important;
@@ -13,31 +13,31 @@ body.DesktopUI .PP7LM0Ow1K5qkR8WElLpt {
     background-color: rgb(var(--st-color-3));
 }
 
-body.DesktopUI :has(._1bGewp3tfzqAF6fVTFFUOz:not([style="display: none;"])) .PP7LM0Ow1K5qkR8WElLpt {
+body.DesktopUI :has(.AG1LMhd36Ls-:not([style="display: none;"])) .JFSzUCtMXFw- {
     left: calc(16px + 12px) !important;
 }
 
 
 /* Items */
-body.DesktopUI ._1n7Wloe5jZ6fSuvV18NNWI,
-body.DesktopUI ._1BAKXmqQdWRWmWX9_CbhuY {
+body.DesktopUI ._76JQCA2LSJ0-,
+body.DesktopUI .Ms21PK5mdjY- {
     padding: 6px 12px;
     font-weight: 500;
     border-radius: var(--st-border-radius);
     color: #9c9c9c;
 }
-body.DesktopUI ._1n7Wloe5jZ6fSuvV18NNWI:hover,
-body.DesktopUI ._1BAKXmqQdWRWmWX9_CbhuY:hover {
+body.DesktopUI ._76JQCA2LSJ0-:hover,
+body.DesktopUI .Ms21PK5mdjY-:hover {
     color: #fff;
     background-color: rgb(var(--st-color-2));
 }
-body.DesktopUI ._1n7Wloe5jZ6fSuvV18NNWI._18z-3vkWndCBO5WJgFldRK {
+body.DesktopUI ._76JQCA2LSJ0-._1Zkw8Hwe0PE- {
     color: #9c9c9c;
     background: rgb(var(--st-color-2));
 }
 
 
-body.DesktopUI ._3pofGqV0buiKAfMPEs3_82 {
+body.DesktopUI .YdiQsZuXg2E- {
     padding: 0 !important;
     border: unset;
     background: unset;
@@ -45,7 +45,7 @@ body.DesktopUI ._3pofGqV0buiKAfMPEs3_82 {
 }
 
 
-body.DesktopUI .WUOrULWKkGLl3ZUQdDXg8.WUOrULWKkGLl3ZUQdDXg8+._1n7Wloe5jZ6fSuvV18NNWI {
+body.DesktopUI ._1PjdoSdI-Ds-._1PjdoSdI-Ds-+._76JQCA2LSJ0- {
     border: none;
 }
 
@@ -53,46 +53,46 @@ body.DesktopUI .WUOrULWKkGLl3ZUQdDXg8.WUOrULWKkGLl3ZUQdDXg8+._1n7Wloe5jZ6fSuvV18
 /*
 ! Play/Install/... button
 */
-body.DesktopUI .Z5iAXBkRFGnwpXsO8ANTl._1n7Wloe5jZ6fSuvV18NNWI {
+body.DesktopUI .OTYVuJUC6q4-._76JQCA2LSJ0- {
     min-width: 146px;
     font-weight: 700;
     color: #fff;
     background: unset;
 }
 
-body.DesktopUI .Z5iAXBkRFGnwpXsO8ANTl._1n7Wloe5jZ6fSuvV18NNWI:has(.SVGIcon_Download) {
+body.DesktopUI .OTYVuJUC6q4-._76JQCA2LSJ0-:has(.SVGIcon_Download) {
     background-color: rgb(var(--st-blue));
 }
 
-body.DesktopUI .Z5iAXBkRFGnwpXsO8ANTl._1n7Wloe5jZ6fSuvV18NNWI:has(.SVGIcon_Download):hover {
+body.DesktopUI .OTYVuJUC6q4-._76JQCA2LSJ0-:has(.SVGIcon_Download):hover {
     background: none;
     background-color: rgb(var(--st-blue-hover));
 }
 
-body.DesktopUI .Z5iAXBkRFGnwpXsO8ANTl._1n7Wloe5jZ6fSuvV18NNWI:has(.SVGIcon_Play) {
+body.DesktopUI .OTYVuJUC6q4-._76JQCA2LSJ0-:has(.SVGIcon_Play) {
     background-color: rgb(var(--st-green));
 }
 
-body.DesktopUI .Z5iAXBkRFGnwpXsO8ANTl._1n7Wloe5jZ6fSuvV18NNWI:has(.SVGIcon_Play):hover {
+body.DesktopUI .OTYVuJUC6q4-._76JQCA2LSJ0-:has(.SVGIcon_Play):hover {
     background: none;
     background-color: rgb(var(--st-green-hover));
 }
 
-body.DesktopUI .Z5iAXBkRFGnwpXsO8ANTl._1n7Wloe5jZ6fSuvV18NNWI:has(.SVGIcon_Trash) {
+body.DesktopUI .OTYVuJUC6q4-._76JQCA2LSJ0-:has(.SVGIcon_Trash) {
     background-color: rgb(var(--st-red));
 }
 
-body.DesktopUI .Z5iAXBkRFGnwpXsO8ANTl._1n7Wloe5jZ6fSuvV18NNWI:has(.SVGIcon_Trash):hover {
+body.DesktopUI .OTYVuJUC6q4-._76JQCA2LSJ0-:has(.SVGIcon_Trash):hover {
     background: none;
     background-color: rgb(var(--st-red-hover));
 }
 
 
 /* Divider */
-body.DesktopUI ._2jXHP0742MyApMUVUM8IFn._21GPYlKBCLsHQpTsHw_RL_,
-body.DesktopUI .WUOrULWKkGLl3ZUQdDXg8,
-body.DesktopUI .IjIBR_wDDi2N77Oz4KAT4,
-body.DesktopUI ._2kvdTEDgtIT7T9wZIzanom {
+body.DesktopUI .odv3qL0jKrQ-.W3k-lO8dAVk-,
+body.DesktopUI ._1PjdoSdI-Ds-,
+body.DesktopUI .TeCmREWVgIQ-,
+body.DesktopUI .EricJad6tHA- {
     width: auto;
     height: 3px;
     margin: 2px 6px;
@@ -104,13 +104,13 @@ body.DesktopUI ._2kvdTEDgtIT7T9wZIzanom {
 
 
 /* Hide last Divider from tray menu */
-body.DesktopUI .WUOrULWKkGLl3ZUQdDXg8:nth-last-child(1) {
+body.DesktopUI ._1PjdoSdI-Ds-:nth-last-child(1) {
     display: none;
 }
 
 
 /* New Badge */
-body.DesktopUI ._3EvKu7VyTGMoDtbyugKQ5H {
+body.DesktopUI ._67TPdcv2584- {
     margin: 0 6px 0 0;
     padding: 0 6px;
     border-radius: var(--st-border-radius);
@@ -122,7 +122,7 @@ body.DesktopUI ._3EvKu7VyTGMoDtbyugKQ5H {
 /*
 & Userpannel Notifications
 */
-body.DesktopUI .PP7LM0Ow1K5qkR8WElLpt:is(._1UgM1Pm8SbTWX7_2f-crGt, .utQL2z8t8js-) {
+body.DesktopUI .JFSzUCtMXFw-.utQL2z8t8js- {
     box-shadow: unset;
 }
 
@@ -130,7 +130,7 @@ body.DesktopUI .PP7LM0Ow1K5qkR8WElLpt:is(._1UgM1Pm8SbTWX7_2f-crGt, .utQL2z8t8js-
 /*
 ! Header
 */
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n .MCa4RMSvWJwwWjcZP2wTT {
+body.DesktopUI .n2n5yuvfD-s- .JX7h-dItcEs- {
     margin-bottom: 6px;
     padding: 6px 6px 6px 12px;
     border-radius: var(--st-border-radius);
@@ -139,19 +139,19 @@ body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n .MCa4RMSvWJwwWjcZP2wTT {
 
 
 /** Text */
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n .MCa4RMSvWJwwWjcZP2wTT ._3zQLPuC3M-NPNa1tVda9Dz {
+body.DesktopUI .n2n5yuvfD-s- .JX7h-dItcEs- .-fXlVm2q6Sk- {
     font-size: 14px;
     text-transform: uppercase;
 }
 
 
 /** Button */
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n .MCa4RMSvWJwwWjcZP2wTT ._1oERP7bVictkby2hP4BBva {
+body.DesktopUI .n2n5yuvfD-s- .JX7h-dItcEs- .xplDJzQRG2A- {
     padding: 6px 12px;
     border-radius: var(--st-border-radius);
     background-color: rgb(var(--st-color-4));
 }
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n .MCa4RMSvWJwwWjcZP2wTT ._1oERP7bVictkby2hP4BBva:hover {
+body.DesktopUI .n2n5yuvfD-s- .JX7h-dItcEs- .xplDJzQRG2A-:hover {
     background-color: rgb(var(--st-color-3));
 }
 
@@ -159,28 +159,28 @@ body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n .MCa4RMSvWJwwWjcZP2wTT ._1oERP7bVictkby2
 /*
 ! Items
 */
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- {
     display: flex;
     flex-direction: column;
     gap: 6px;
     margin: 0;
 }
 
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P ._2m6H7Jmk-G-Nrbif_wDoTx {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- .NxN9YQCsfLA- {
     gap: 6px;
     margin: 0;
 }
 
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P ._3zfQA8bEKpisPtsyT4SovP {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- .pgLfQtIqMKk- {
     min-height: unset;
 }
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P ._3zfQA8bEKpisPtsyT4SovP:hover {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- .pgLfQtIqMKk-:hover {
     background: unset;
 }
 
 
 /** Item */
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(.QFW0BtI4l77AFmv1xLAkx, ._3B8wRA4H7e_oSksYNqpSPv, ._2h6KD6p6y4vIgO2Toxx-_K, ._2NdiftmP-B3C4LPWnNGTCB, ._25gii5r23MmAqXvLZj24tK, ._3k90ug209sE23xAMqcM74s, ._3oKFhPrh1lbp-WtA72Q2Yi, ._3GiOMfMgSIk-, .rnSSdvjnnIY-, .WRvk-2z-S7U-, .PqHuV1F7Sv8-, .YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(._3GiOMfMgSIk-, .rnSSdvjnnIY-, .WRvk-2z-S7U-, .PqHuV1F7Sv8-, .YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) {
     box-sizing: border-box;
     width: 100%;
     height: unset;
@@ -189,24 +189,24 @@ body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(.QFW0BtI4l7
     border-radius: var(--st-border-radius);
     background: rgb(var(--st-color-4));
 }
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(.QFW0BtI4l77AFmv1xLAkx, ._3B8wRA4H7e_oSksYNqpSPv, ._2h6KD6p6y4vIgO2Toxx-_K, ._2NdiftmP-B3C4LPWnNGTCB, ._25gii5r23MmAqXvLZj24tK, ._3k90ug209sE23xAMqcM74s, ._3oKFhPrh1lbp-WtA72Q2Yi, ._3GiOMfMgSIk-, .rnSSdvjnnIY-, .WRvk-2z-S7U-, .PqHuV1F7Sv8-, .YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-):hover {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(._3GiOMfMgSIk-, .rnSSdvjnnIY-, .WRvk-2z-S7U-, .PqHuV1F7Sv8-, .YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-):hover {
     background: rgb(var(--st-color-2));
 }
 
 
 /*^ Pinned Item */
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._25gii5r23MmAqXvLZj24tK, ._3k90ug209sE23xAMqcM74s, ._3oKFhPrh1lbp-WtA72Q2Yi, .YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) > :is(._1SQjN025UZ0z_8AkWHCsGd, ._5TOP1rhjK9g-) {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) > ._5TOP1rhjK9g- {
     width: 100%;
     margin: 0;
 }
 
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._25gii5r23MmAqXvLZj24tK, ._3k90ug209sE23xAMqcM74s, ._3oKFhPrh1lbp-WtA72Q2Yi, .YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) :is(.h-lNlCUnCRbIcn38-Oqaw, ._4wHdhfSncuQ-) {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) ._4wHdhfSncuQ- {
     gap: 8px;
     font-weight: 600;
     color: #fff;
 }
 
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._25gii5r23MmAqXvLZj24tK, ._3k90ug209sE23xAMqcM74s, ._3oKFhPrh1lbp-WtA72Q2Yi, .YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) :is(._2auM-VHPU-KKomAWyuWrSV, .X7vR4UwyQ10-) {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) .X7vR4UwyQ10- {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -219,11 +219,11 @@ body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._25gii5r23
     background-color: rgb(var(--st-blue), .2);
 }
 
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._25gii5r23MmAqXvLZj24tK, ._3k90ug209sE23xAMqcM74s, ._3oKFhPrh1lbp-WtA72Q2Yi, .YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) :is(._2auM-VHPU-KKomAWyuWrSV, .X7vR4UwyQ10-) > svg {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) .X7vR4UwyQ10- > svg {
     display: none;
 }
 
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._25gii5r23MmAqXvLZj24tK, ._3k90ug209sE23xAMqcM74s, ._3oKFhPrh1lbp-WtA72Q2Yi, .YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) :is(._2auM-VHPU-KKomAWyuWrSV, .X7vR4UwyQ10-)::before {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) .X7vR4UwyQ10-::before {
     content: "\f115";
     font-size: 16px;
     font-family: FluentSystemIcons-Filled !important;
@@ -237,82 +237,82 @@ body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._25gii5r23
 }
 
 /* Pinned Gift */
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._25gii5r23MmAqXvLZj24tK, ._3k90ug209sE23xAMqcM74s, ._3oKFhPrh1lbp-WtA72Q2Yi, .YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) :is(._2auM-VHPU-KKomAWyuWrSV, .X7vR4UwyQ10-):has([d="M2 7H16V13H2V7Z"]) {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) .X7vR4UwyQ10-:has([d="M2 7H16V13H2V7Z"]) {
     background-color: rgb(var(--st-green), .2);
 }
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._25gii5r23MmAqXvLZj24tK, ._3k90ug209sE23xAMqcM74s, ._3oKFhPrh1lbp-WtA72Q2Yi, .YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) :is(._2auM-VHPU-KKomAWyuWrSV, .X7vR4UwyQ10-):has([d="M2 7H16V13H2V7Z"])::before {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) .X7vR4UwyQ10-:has([d="M2 7H16V13H2V7Z"])::before {
     content: "\f45a";
     color: rgb(var(--st-green));
 }
 
 /* Pinned Trade Offer */
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._25gii5r23MmAqXvLZj24tK, ._3k90ug209sE23xAMqcM74s, ._3oKFhPrh1lbp-WtA72Q2Yi, .YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) :is(._2auM-VHPU-KKomAWyuWrSV, .X7vR4UwyQ10-):has([d^="M11 17.67"]) {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) .X7vR4UwyQ10-:has([d^="M11 17.67"]) {
     background-color: rgb(var(--st-yellow), .2);
 }
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._25gii5r23MmAqXvLZj24tK, ._3k90ug209sE23xAMqcM74s, ._3oKFhPrh1lbp-WtA72Q2Yi, .YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) :is(._2auM-VHPU-KKomAWyuWrSV, .X7vR4UwyQ10-):has([d^="M11 17.67"])::before {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) .X7vR4UwyQ10-:has([d^="M11 17.67"])::before {
     content: "\e143";
     color: rgb(var(--st-yellow));
 }
 
 /* Pinned New Inventory Item */
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._25gii5r23MmAqXvLZj24tK, ._3k90ug209sE23xAMqcM74s, ._3oKFhPrh1lbp-WtA72Q2Yi, .YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) :is(._2auM-VHPU-KKomAWyuWrSV, .X7vR4UwyQ10-):has([d^="M18 17.8L4 10.05"]) {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) .X7vR4UwyQ10-:has([d^="M18 17.8L4 10.05"]) {
     background-color: rgb(var(--st-yellow), .2);
 }
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._25gii5r23MmAqXvLZj24tK, ._3k90ug209sE23xAMqcM74s, ._3oKFhPrh1lbp-WtA72Q2Yi, .YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) :is(._2auM-VHPU-KKomAWyuWrSV, .X7vR4UwyQ10-):has([d^="M18 17.8L4 10.05"])::before {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) .X7vR4UwyQ10-:has([d^="M18 17.8L4 10.05"])::before {
     content: "\e148";
     color: rgb(var(--st-yellow));
 }
 
 /* Pinned Friend Invite */
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._25gii5r23MmAqXvLZj24tK, ._3k90ug209sE23xAMqcM74s, ._3oKFhPrh1lbp-WtA72Q2Yi, .YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) :is(._2auM-VHPU-KKomAWyuWrSV, .X7vR4UwyQ10-):has([d^="M5.63604 19.636"])::before {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) .X7vR4UwyQ10-:has([d^="M5.63604 19.636"])::before {
     content: "\f5cd";
 }
 
 /* Pinned Comment */
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._25gii5r23MmAqXvLZj24tK, ._3k90ug209sE23xAMqcM74s, ._3oKFhPrh1lbp-WtA72Q2Yi, .YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) :is(._2auM-VHPU-KKomAWyuWrSV, .X7vR4UwyQ10-):has([d^="M2 4V20V24L7 20H24V4H2Z"])::before {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) .X7vR4UwyQ10-:has([d^="M2 4V20V24L7 20H24V4H2Z"])::before {
     content: "\f300";
 }
 
 /* Pinned Offline Message */
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._25gii5r23MmAqXvLZj24tK, ._3k90ug209sE23xAMqcM74s, ._3oKFhPrh1lbp-WtA72Q2Yi, .YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) :is(._2auM-VHPU-KKomAWyuWrSV, .X7vR4UwyQ10-):has([d^="M2 6V27H12L18 34"])::before {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) .X7vR4UwyQ10-:has([d^="M2 6V27H12L18 34"])::before {
     content: "\f287";
 }
 
 /* Pinned Async Game */
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._25gii5r23MmAqXvLZj24tK, ._3k90ug209sE23xAMqcM74s, ._3oKFhPrh1lbp-WtA72Q2Yi, .YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) :is(._2auM-VHPU-KKomAWyuWrSV, .X7vR4UwyQ10-):has([d^="M14 17C15.4706"]) {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) .X7vR4UwyQ10-:has([d^="M14 17C15.4706"]) {
     background-color: rgb(var(--st-accent-1), .2);
 }
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._25gii5r23MmAqXvLZj24tK, ._3k90ug209sE23xAMqcM74s, ._3oKFhPrh1lbp-WtA72Q2Yi, .YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) :is(._2auM-VHPU-KKomAWyuWrSV, .X7vR4UwyQ10-):has([d^="M14 17C15.4706"])::before {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) .X7vR4UwyQ10-:has([d^="M14 17C15.4706"])::before {
     content: "\f455";
     color: rgb(var(--st-accent-1));
 }
 
 /* Pinned Moderator Message */
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._25gii5r23MmAqXvLZj24tK, ._3k90ug209sE23xAMqcM74s, ._3oKFhPrh1lbp-WtA72Q2Yi, .YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) :is(._2auM-VHPU-KKomAWyuWrSV, .X7vR4UwyQ10-):has([d^="M31.7 15.2077"]) {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) .X7vR4UwyQ10-:has([d^="M31.7 15.2077"]) {
     background-color: rgb(var(--st-red), .2);
 }
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._25gii5r23MmAqXvLZj24tK, ._3k90ug209sE23xAMqcM74s, ._3oKFhPrh1lbp-WtA72Q2Yi, .YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) :is(._2auM-VHPU-KKomAWyuWrSV, .X7vR4UwyQ10-):has([d^="M31.7 15.2077"])::before {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) .X7vR4UwyQ10-:has([d^="M31.7 15.2077"])::before {
     content: "\f6cc";
     color: rgb(var(--st-red));
 }
 
 /* Pinned Help Request */
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._25gii5r23MmAqXvLZj24tK, ._3k90ug209sE23xAMqcM74s, ._3oKFhPrh1lbp-WtA72Q2Yi, .YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) :is(._2auM-VHPU-KKomAWyuWrSV, .X7vR4UwyQ10-):has([d^="M16.48 35.05V29.35"])::before {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) .X7vR4UwyQ10-:has([d^="M16.48 35.05V29.35"])::before {
     content: "\f648";
 }
 
 /* Pinned Family Invite */
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._25gii5r23MmAqXvLZj24tK, ._3k90ug209sE23xAMqcM74s, ._3oKFhPrh1lbp-WtA72Q2Yi, .YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) :is(._2auM-VHPU-KKomAWyuWrSV, .X7vR4UwyQ10-):has([d^="M12.4163 25.7599"]) {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) .X7vR4UwyQ10-:has([d^="M12.4163 25.7599"]) {
     background-color: rgb(var(--st-accent-1), .2);
 }
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._25gii5r23MmAqXvLZj24tK, ._3k90ug209sE23xAMqcM74s, ._3oKFhPrh1lbp-WtA72Q2Yi, .YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) :is(._2auM-VHPU-KKomAWyuWrSV, .X7vR4UwyQ10-):has([d^="M12.4163 25.7599"])::before {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.YR06jcjcqq0-, .N-3dV6EGIb0-, .nvOZwARKtWQ-) .X7vR4UwyQ10-:has([d^="M12.4163 25.7599"])::before {
     content: "\f5b3";
     color: rgb(var(--st-accent-1));
 }
 
 
 /*^ Image */
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(.QFW0BtI4l77AFmv1xLAkx, ._3B8wRA4H7e_oSksYNqpSPv, ._2h6KD6p6y4vIgO2Toxx-_K, ._2NdiftmP-B3C4LPWnNGTCB, ._3GiOMfMgSIk-, .rnSSdvjnnIY-, .WRvk-2z-S7U-, .PqHuV1F7Sv8-) > :is(._1VRx9qVxigUC4qeM0NWNMR, .XA47jRZ-kl4-) {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(._3GiOMfMgSIk-, .rnSSdvjnnIY-, .WRvk-2z-S7U-, .PqHuV1F7Sv8-) > .XA47jRZ-kl4- {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -323,15 +323,15 @@ body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(.QFW0BtI4l7
     background-color: rgb(var(--st-blue), .2);
 }
 
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(.QFW0BtI4l77AFmv1xLAkx, ._3B8wRA4H7e_oSksYNqpSPv, ._2h6KD6p6y4vIgO2Toxx-_K, ._2NdiftmP-B3C4LPWnNGTCB, ._3GiOMfMgSIk-, .rnSSdvjnnIY-, .WRvk-2z-S7U-, .PqHuV1F7Sv8-) > :is(._1VRx9qVxigUC4qeM0NWNMR, .XA47jRZ-kl4-) > * {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(._3GiOMfMgSIk-, .rnSSdvjnnIY-, .WRvk-2z-S7U-, .PqHuV1F7Sv8-) > .XA47jRZ-kl4- > * {
     display: none;
 }
 
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._1iutOH026zK2dbpsMFDmMm, .ZQ9KB1rwRQg-) {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- .ZQ9KB1rwRQg- {
     display: none;
 }
 
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(.QFW0BtI4l77AFmv1xLAkx, ._3B8wRA4H7e_oSksYNqpSPv, ._2h6KD6p6y4vIgO2Toxx-_K, ._2NdiftmP-B3C4LPWnNGTCB, ._3GiOMfMgSIk-, .rnSSdvjnnIY-, .WRvk-2z-S7U-, .PqHuV1F7Sv8-) > :is(._1VRx9qVxigUC4qeM0NWNMR, .XA47jRZ-kl4-)::before {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(._3GiOMfMgSIk-, .rnSSdvjnnIY-, .WRvk-2z-S7U-, .PqHuV1F7Sv8-) > .XA47jRZ-kl4-::before {
     content: "\f115";
     font-size: 24px;
     font-family: FluentSystemIcons-Filled !important;
@@ -345,108 +345,108 @@ body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(.QFW0BtI4l7
 }
 
 /* Gift */
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._3B8wRA4H7e_oSksYNqpSPv, .rnSSdvjnnIY-, ._2h6KD6p6y4vIgO2Toxx-_K, .WRvk-2z-S7U-):has(:is(._2auM-VHPU-KKomAWyuWrSV, .X7vR4UwyQ10-) [d="M2 7H16V13H2V7Z"]) > :is(._1VRx9qVxigUC4qeM0NWNMR, .XA47jRZ-kl4-) {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.rnSSdvjnnIY-, .WRvk-2z-S7U-):has(.X7vR4UwyQ10- [d="M2 7H16V13H2V7Z"]) > .XA47jRZ-kl4- {
     background-color: rgb(var(--st-green), .2);
 }
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._3B8wRA4H7e_oSksYNqpSPv, .rnSSdvjnnIY-, ._2h6KD6p6y4vIgO2Toxx-_K, .WRvk-2z-S7U-):has(:is(._2auM-VHPU-KKomAWyuWrSV, .X7vR4UwyQ10-) [d="M2 7H16V13H2V7Z"]) > :is(._1VRx9qVxigUC4qeM0NWNMR, .XA47jRZ-kl4-)::before {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.rnSSdvjnnIY-, .WRvk-2z-S7U-):has(.X7vR4UwyQ10- [d="M2 7H16V13H2V7Z"]) > .XA47jRZ-kl4-::before {
     content: "\f45a";
     color: rgb(var(--st-green));
 }
 
 /* Wishlist Sale */
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._3B8wRA4H7e_oSksYNqpSPv, .rnSSdvjnnIY-, ._2h6KD6p6y4vIgO2Toxx-_K, .WRvk-2z-S7U-):has(:is(._2auM-VHPU-KKomAWyuWrSV, .X7vR4UwyQ10-) [d^="M33.78 19.22"], ._1GTWEgiW95vRIhUWfk6omo, .JxEGxPRLYiU-) > :is(._1VRx9qVxigUC4qeM0NWNMR, .XA47jRZ-kl4-)::before {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.rnSSdvjnnIY-, .WRvk-2z-S7U-):has(.X7vR4UwyQ10- [d^="M33.78 19.22"], .JxEGxPRLYiU-, .JxEGxPRLYiU-) > .XA47jRZ-kl4-::before {
     content: "\f09b6";
     color: rgb(var(--st-blue));
 }
 
 /* Trade Offer */
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._3B8wRA4H7e_oSksYNqpSPv, .rnSSdvjnnIY-, ._2h6KD6p6y4vIgO2Toxx-_K, .WRvk-2z-S7U-):has(:is(._2auM-VHPU-KKomAWyuWrSV, .X7vR4UwyQ10-) [d^="M11 17.67"]) > :is(._1VRx9qVxigUC4qeM0NWNMR, .XA47jRZ-kl4-) {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.rnSSdvjnnIY-, .WRvk-2z-S7U-):has(.X7vR4UwyQ10- [d^="M11 17.67"]) > .XA47jRZ-kl4- {
     background-color: rgb(var(--st-yellow), .2);
 }
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._3B8wRA4H7e_oSksYNqpSPv, .rnSSdvjnnIY-, ._2h6KD6p6y4vIgO2Toxx-_K, .WRvk-2z-S7U-):has(:is(._2auM-VHPU-KKomAWyuWrSV, .X7vR4UwyQ10-) [d^="M11 17.67"]) > :is(._1VRx9qVxigUC4qeM0NWNMR, .XA47jRZ-kl4-)::before {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.rnSSdvjnnIY-, .WRvk-2z-S7U-):has(.X7vR4UwyQ10- [d^="M11 17.67"]) > .XA47jRZ-kl4-::before {
     content: "\e143";
     color: rgb(var(--st-yellow));
 }
 
 /* New inventory item */
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._3B8wRA4H7e_oSksYNqpSPv, .rnSSdvjnnIY-, ._2h6KD6p6y4vIgO2Toxx-_K, .WRvk-2z-S7U-):has(:is(._2auM-VHPU-KKomAWyuWrSV, .X7vR4UwyQ10-) [d^="M18 17.8L4 10.05"]) > :is(._1VRx9qVxigUC4qeM0NWNMR, .XA47jRZ-kl4-) {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.rnSSdvjnnIY-, .WRvk-2z-S7U-):has(.X7vR4UwyQ10- [d^="M18 17.8L4 10.05"]) > .XA47jRZ-kl4- {
     background-color: rgb(var(--st-yellow), .2);
 }
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._3B8wRA4H7e_oSksYNqpSPv, .rnSSdvjnnIY-, ._2h6KD6p6y4vIgO2Toxx-_K, .WRvk-2z-S7U-):has(:is(._2auM-VHPU-KKomAWyuWrSV, .X7vR4UwyQ10-) [d^="M18 17.8L4 10.05"]) > :is(._1VRx9qVxigUC4qeM0NWNMR, .XA47jRZ-kl4-)::before {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.rnSSdvjnnIY-, .WRvk-2z-S7U-):has(.X7vR4UwyQ10- [d^="M18 17.8L4 10.05"]) > .XA47jRZ-kl4-::before {
     content: "\e148";
     color: rgb(var(--st-yellow));
 }
 
 /* Friend Invite */
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._3B8wRA4H7e_oSksYNqpSPv, .rnSSdvjnnIY-, ._2h6KD6p6y4vIgO2Toxx-_K, .WRvk-2z-S7U-):has(:is(._2auM-VHPU-KKomAWyuWrSV, .X7vR4UwyQ10-) [d^="M5.63604 19.636"]) > :is(._1VRx9qVxigUC4qeM0NWNMR, .XA47jRZ-kl4-)::before {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.rnSSdvjnnIY-, .WRvk-2z-S7U-):has(.X7vR4UwyQ10- [d^="M5.63604 19.636"]) > .XA47jRZ-kl4-::before {
     content: "\f5cd";
     color: rgb(var(--st-blue));
 }
 
 /* Comment */
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._3B8wRA4H7e_oSksYNqpSPv, .rnSSdvjnnIY-, ._2h6KD6p6y4vIgO2Toxx-_K, .WRvk-2z-S7U-):has(:is(._2auM-VHPU-KKomAWyuWrSV, .X7vR4UwyQ10-) [d^="M2 4V20V24L7 20H24V4H2Z"]) > :is(._1VRx9qVxigUC4qeM0NWNMR, .XA47jRZ-kl4-)::before {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.rnSSdvjnnIY-, .WRvk-2z-S7U-):has(.X7vR4UwyQ10- [d^="M2 4V20V24L7 20H24V4H2Z"]) > .XA47jRZ-kl4-::before {
     content: "\f300";
     color: rgb(var(--st-blue));
 }
 
 /* Async Game */
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._3B8wRA4H7e_oSksYNqpSPv, .rnSSdvjnnIY-, ._2h6KD6p6y4vIgO2Toxx-_K, .WRvk-2z-S7U-):has(:is(._2auM-VHPU-KKomAWyuWrSV, .X7vR4UwyQ10-) [d^="M14 17C15.4706"]) > :is(._1VRx9qVxigUC4qeM0NWNMR, .XA47jRZ-kl4-) {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.rnSSdvjnnIY-, .WRvk-2z-S7U-):has(.X7vR4UwyQ10- [d^="M14 17C15.4706"]) > .XA47jRZ-kl4- {
     background-color: rgb(var(--st-accent-1), .2);
 }
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._3B8wRA4H7e_oSksYNqpSPv, .rnSSdvjnnIY-, ._2h6KD6p6y4vIgO2Toxx-_K, .WRvk-2z-S7U-):has(:is(._2auM-VHPU-KKomAWyuWrSV, .X7vR4UwyQ10-) [d^="M14 17C15.4706"]) > :is(._1VRx9qVxigUC4qeM0NWNMR, .XA47jRZ-kl4-)::before {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.rnSSdvjnnIY-, .WRvk-2z-S7U-):has(.X7vR4UwyQ10- [d^="M14 17C15.4706"]) > .XA47jRZ-kl4-::before {
     content: "\f455";
     color: rgb(var(--st-accent-1));
 }
 
 /* Moderator Message */
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._3B8wRA4H7e_oSksYNqpSPv, .rnSSdvjnnIY-, ._2h6KD6p6y4vIgO2Toxx-_K, .WRvk-2z-S7U-):has(:is(._2auM-VHPU-KKomAWyuWrSV, .X7vR4UwyQ10-) [d^="M31.7 15.2077"]) > :is(._1VRx9qVxigUC4qeM0NWNMR, .XA47jRZ-kl4-) {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.rnSSdvjnnIY-, .WRvk-2z-S7U-):has(.X7vR4UwyQ10- [d^="M31.7 15.2077"]) > .XA47jRZ-kl4- {
     background-color: rgb(var(--st-red), .2);
 }
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._3B8wRA4H7e_oSksYNqpSPv, .rnSSdvjnnIY-, ._2h6KD6p6y4vIgO2Toxx-_K, .WRvk-2z-S7U-):has(:is(._2auM-VHPU-KKomAWyuWrSV, .X7vR4UwyQ10-) [d^="M31.7 15.2077"]) > :is(._1VRx9qVxigUC4qeM0NWNMR, .XA47jRZ-kl4-)::before {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.rnSSdvjnnIY-, .WRvk-2z-S7U-):has(.X7vR4UwyQ10- [d^="M31.7 15.2077"]) > .XA47jRZ-kl4-::before {
     content: "\f6cc";
     color: rgb(var(--st-red));
 }
 
 /* Help Request */
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._3B8wRA4H7e_oSksYNqpSPv, .rnSSdvjnnIY-, ._2h6KD6p6y4vIgO2Toxx-_K, .WRvk-2z-S7U-):has(:is(._2auM-VHPU-KKomAWyuWrSV, .X7vR4UwyQ10-) [d^="M16.48 35.05V29.35"]) > :is(._1VRx9qVxigUC4qeM0NWNMR, .XA47jRZ-kl4-)::before {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.rnSSdvjnnIY-, .WRvk-2z-S7U-):has(.X7vR4UwyQ10- [d^="M16.48 35.05V29.35"]) > .XA47jRZ-kl4-::before {
     content: "\f648";
     color: rgb(var(--st-blue));
 }
 
 /* Family Notification */
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._3B8wRA4H7e_oSksYNqpSPv, .rnSSdvjnnIY-, ._2h6KD6p6y4vIgO2Toxx-_K, .WRvk-2z-S7U-):has(:is(._2auM-VHPU-KKomAWyuWrSV, .X7vR4UwyQ10-) [d^="M12.4163 25.7599"]) > :is(._1VRx9qVxigUC4qeM0NWNMR, .XA47jRZ-kl4-) {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.rnSSdvjnnIY-, .WRvk-2z-S7U-):has(.X7vR4UwyQ10- [d^="M12.4163 25.7599"]) > .XA47jRZ-kl4- {
     background-color: rgb(var(--st-accent-1), .2);
 }
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._3B8wRA4H7e_oSksYNqpSPv, .rnSSdvjnnIY-, ._2h6KD6p6y4vIgO2Toxx-_K, .WRvk-2z-S7U-):has(:is(._2auM-VHPU-KKomAWyuWrSV, .X7vR4UwyQ10-) [d^="M12.4163 25.7599"]) > :is(._1VRx9qVxigUC4qeM0NWNMR, .XA47jRZ-kl4-)::before {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.rnSSdvjnnIY-, .WRvk-2z-S7U-):has(.X7vR4UwyQ10- [d^="M12.4163 25.7599"]) > .XA47jRZ-kl4-::before {
     content: "\f5b3";
     color: rgb(var(--st-accent-1));
 }
 
 
 /*^ Text */
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(.QFW0BtI4l77AFmv1xLAkx, ._3B8wRA4H7e_oSksYNqpSPv, ._2h6KD6p6y4vIgO2Toxx-_K, ._2NdiftmP-B3C4LPWnNGTCB, ._3GiOMfMgSIk-, .rnSSdvjnnIY-, .WRvk-2z-S7U-, .PqHuV1F7Sv8-) > :is(._1SQjN025UZ0z_8AkWHCsGd, ._5TOP1rhjK9g-) {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(._3GiOMfMgSIk-, .rnSSdvjnnIY-, .WRvk-2z-S7U-, .PqHuV1F7Sv8-) > ._5TOP1rhjK9g- {
     flex: 1;
     margin-left: 8px;
     margin-inline-start: 8px;
 }
 
 /* Header icon */
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._3u0Sb5gUTscs0TQlKpA7WZ, .cfYT-RvHPnk-) :is(._2auM-VHPU-KKomAWyuWrSV, .X7vR4UwyQ10-) {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- .cfYT-RvHPnk- .X7vR4UwyQ10- {
     display: none;
 }
 
 /* Title */
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._1SQjN025UZ0z_8AkWHCsGd, ._5TOP1rhjK9g-) :is(._26v9mHAi56x63OwY-jxett, .uxNRiRH0W-8-) {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- ._5TOP1rhjK9g- .uxNRiRH0W-8- {
     font-weight: 700;
 }
 
 /* Unread dot */
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._1pIhbqWsrCVPaGGYc6fT-H, .dNwwI424aTg-) {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- .dNwwI424aTg- {
     top: 8px;
     inset-inline-end: 8px;
     filter: none;
 }
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._1pIhbqWsrCVPaGGYc6fT-H, .dNwwI424aTg-) svg {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- .dNwwI424aTg- svg {
     display: block;
     color: rgb(var(--st-accent-1));
 }
@@ -455,6 +455,6 @@ body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n ._3sTMvhkGXqBzwhsP2-IA5P :is(._1pIhbqWsr
 /*
 ! No Notifications
 */
-body.DesktopUI ._2EstNjFIIZm_WUSKm5Wt7n .p2CKe5nuC_8YgWL_lZbNn {
+body.DesktopUI .n2n5yuvfD-s- .CZZybaGEQkg- {
     padding: 0;
 }
