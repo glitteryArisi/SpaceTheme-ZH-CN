@@ -1,6 +1,22 @@
 import './webkit/community/friendsThatPlayed.js';
 import { waitForElement } from './utils.js';
 
+// localStorage can be unavailable (null) in some Steam webhelper contexts;
+// never let a missing storage object break the page script.
+const storageGet = (key) => {
+    try {
+        return window.localStorage?.getItem(key) ?? null;
+    } catch {
+        return null;
+    }
+};
+
+const storageSet = (key, value) => {
+    try {
+        window.localStorage?.setItem(key, value);
+    } catch {}
+};
+
 (async function() {
     // should work only on search page
     if (!window.location.pathname.startsWith('/search')) return;
@@ -35,19 +51,19 @@ import { waitForElement } from './utils.js';
 
     gridBtn.addEventListener('click', () => {
         document.body.classList.add('st-grid-view');
-        localStorage.setItem('st-search-view', 'grid');
+        storageSet('st-search-view', 'grid');
         gridBtn.classList.add('active');
         listBtn.classList.remove('active');
     });
 
     listBtn.addEventListener('click', () => {
         document.body.classList.remove('st-grid-view');
-        localStorage.setItem('st-search-view', 'list');
+        storageSet('st-search-view', 'list');
         listBtn.classList.add('active');
         gridBtn.classList.remove('active');
     });
 
-    if (localStorage.getItem('st-search-view') === 'list') {
+    if (storageGet('st-search-view') === 'list') {
         document.body.classList.remove('st-grid-view');
         listBtn.classList.add('active');
     } else {

@@ -561,8 +561,14 @@ const buildUserPanel = () => {
 const sidebarWidthKey = 'st-sidebar-width';
 
 const getSidebarWidth = () => {
-    const width = parseFloat(localStorage.getItem(sidebarWidthKey) ?? localStorage.getItem('GameListWidthPercentage'));
-    return Number.isNaN(width) ? null : width;
+    try {
+        const storage = window.localStorage;
+        if (!storage) return null;
+        const width = parseFloat(storage.getItem(sidebarWidthKey) ?? storage.getItem('GameListWidthPercentage'));
+        return Number.isNaN(width) ? null : width;
+    } catch {
+        return null;
+    }
 };
 
 const getLibraryInstance = body => {
@@ -585,8 +591,10 @@ const applySidebarWidth = body => {
 };
 
 const saveSidebarWidth = (body, width) => {
-    localStorage.setItem(sidebarWidthKey, width);
-    localStorage.setItem('GameListWidthPercentage', width);
+    try {
+        window.localStorage?.setItem(sidebarWidthKey, width);
+        window.localStorage?.setItem('GameListWidthPercentage', width);
+    } catch {}
     getLibraryInstance(body)?.setState({ nListWidthPercentage: width });
 };
 
